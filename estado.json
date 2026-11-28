@@ -1,5 +1,5 @@
 {
- "fallos": 9,
+ "fallos": 10,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -19,7 +19,9 @@
   "el-campeon-salva-los-muebles-ante-poio-y-la-ad-ceuta-sale-del-descenso",
   "el-destiny-en-sus-manos",
   "el-presidente-de-la-rfef-recibe-sm-el-rey-su-llegada-al-estadio-metropolitano",
+  "el-sur-seeds-el-ejido-da-la-campanada-en-murcia",
   "el-trofeo-de-los-campeones-se-exhibe-en-la-tierra-de-quien-nos-regalo-nuestra-segunda",
+  "elpozo-ciudad-de-murcia-mete-al-barca-atletic-en-la-zona-de-descenso",
   "en-vivo-jornada-de-duelos-directos",
   "erase-una-vez-en-america-el-comic-oficial-que-cuenta-la-historia-de-nuestra-segunda",
   "espana-cerrara-ante-francia-mas-de-un-siglo-de-historia-en-mestalla",
@@ -28,11 +30,15 @@
   "espana-pulveriza-su-propio-record-en-un-mundial-sub-17",
   "espana-se-medira-francia-en-los-cuartos-de-final-de-la-uefa-nations-league",
   "estreno-con-victoria-en-la-ronda-1-x-x-0",
+  "futbol-calle-20-promueve-la-inclusion-y-la-convivencia-traves-del-futbol-en-barcelona-y",
+  "goleada-del-lider-y-remontada-extremis-del-vigente-campeon",
   "hernan-perez-cita-26-jugadores-para-la-ultima-concentracion-de-2026",
   "j11-partido-aecs-l-hospitalet-ae-penya-esplugues",
   "j11-partido-rayo-majadahonda-fsf-almagro-fsf",
   "j11-partido-sala-5-martorell-futsal-mataro",
+  "jordi-pesquer-un-talento-con-las-ideas-claras",
   "la-copa-de-la-reina-iberdrola-completa-su-cuadro-de-octavos-de-final",
+  "la-copa-del-mundo-llega-cuenca-de-la-mano-de-la-real-federacion-espanola-de-futbol",
   "la-rfef-contara-con-el-presupuesto-mas-alto-de-la-historia-de-433-millones-gracias-la",
   "la-rfef-superara-los-50-millones-de-euros-netos-de-ayudas-sus-federaciones-territoriales",
   "la-rfef-y-breitling-celebran-la-segunda-estrella-con-una-edicion-especial-del-reloj",
@@ -46,16 +52,19 @@
   "mas-de-siete-mil-jovenes-disfrutan-del-trofeo-mundialista-en-santiago-de-compostela",
   "previa-partido-inedito-ilusion-intacta",
   "queremos-volver-ganar-la-nations",
+  "rafael-louzan-preside-en-leon-los-actos-institucionales-con-motivo-del-espana-chile",
   "rafael-louzan-preside-en-madrid-los-actos-institucionales-con-motivo-del-espana-inglaterra",
   "rafael-louzan-visita-la-sede-de-joma-en-toledo",
   "resumenes-la-decima-fecha-del-torneo-clausura-en-juego",
   "rosco-adn-futsal-mataro",
+  "sonia-bermudez-el-ambiente-ha-sidfo-espectacular",
   "sonia-bermudez-sera-una-gran-tarde-de-futbol-en-el-reino",
+  "tarde-de-suenos-y-estrenos-en-leon-3-0",
   "ultimo-entrenamiento-antes-de-viajar-leon",
   "un-illes-balears-palma-futsal-de-record",
   "uzbekistan-sera-el-rival-de-espana-en-dieciseisavos"
  ],
- "ultima": "2026-11-28T13:16:18.560846+00:00",
+ "ultima": "2026-11-28T21:01:42.680266+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -74,6 +83,7 @@
   "cambio de juego el mundial 2030 aterriza en streaming y redefine el negocio audiovisual",
   "caos en el mundial 2030 illa presiona para llevar la final a barcelona y varios clubes amenazan con retirar sus estadios",
   "carlos espí el regreso de un goleador valenciano a su tierra  levanteemv",
+  "ceuta pone a la venta entradas para el concurso de coros de navidad este miércoles",
   "cheste acogerá el estreno de las nuevas motogp de 2027  levanteemv",
   "club cipolletti recibe a juventud antoniana cuánto cuestan las entradas para la revancha en la visera",
   "confirmación oficial mestalla acogerá el partido de españa en la nations league",
@@ -243,5 +253,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-11",
- "comprobaciones_mes": 5
+ "comprobaciones_mes": 6
 }
