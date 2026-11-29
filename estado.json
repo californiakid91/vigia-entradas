@@ -1,9 +1,11 @@
 {
- "fallos": 10,
+ "fallos": 11,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
   "aitana-bonmati-volver-disfrutar",
+  "audios-de-las-revisiones-var-de-la-14a-jornada-en-primera-division-de-la-temporada-202627",
+  "audios-de-las-revisiones-var-de-la-16a-jornada-en-segunda-division-de-la-temporada-202627",
   "cuestion-de-dinamicas",
   "david-gordo-el-grupo-nos-obliga-estar-al-maximo-desde-el-inicio",
   "derrota-por-la-minima-que-no-empata-un-historico-2026",
@@ -64,9 +66,9 @@
   "un-illes-balears-palma-futsal-de-record",
   "uzbekistan-sera-el-rival-de-espana-en-dieciseisavos"
  ],
- "ultima": "2026-11-28T21:01:42.680266+00:00",
+ "ultima": "2026-11-29T01:58:07.887132+00:00",
  "aviso_bloqueo_enviado": true,
- "fallos_google": 0,
+ "fallos_google": 1,
  "google_vistos": [
   "a la venta las entradas para el celta  bournemouth",
   "a la venta las entradas para la grada visitante en el madrid  celta",
@@ -253,5 +255,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-11",
- "comprobaciones_mes": 6
+ "comprobaciones_mes": 7
 }
