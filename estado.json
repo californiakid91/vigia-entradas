@@ -1,5 +1,5 @@
 {
- "fallos": 11,
+ "fallos": 12,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -49,6 +49,7 @@
   "laia-codina-quiero-ser-mejor-futbolista-cada-dia",
   "laliga-en-colaboracion-con-el-comite-de-entrenadores-de-la-rfef-celebra-una-nueva-jornada",
   "leon-nos-mueve-reune-casi-un-centenar-de-profesionales-en-torno-la-preparacion-fisica-en",
+  "liderato-consistente-en-una-jornada-de-victorias-sobre-la-bocina",
   "los-horarios-de-la-jornada-11-de-segunda-federacion",
   "luis-de-la-fuente-el-recorrido-de-la-seleccion-es-muy-largo-y-nos-quedan-muchos-volumenes",
   "mas-de-siete-mil-jovenes-disfrutan-del-trofeo-mundialista-en-santiago-de-compostela",
@@ -66,10 +67,12 @@
   "un-illes-balears-palma-futsal-de-record",
   "uzbekistan-sera-el-rival-de-espana-en-dieciseisavos"
  ],
- "ultima": "2026-11-29T01:58:07.887132+00:00",
+ "ultima": "2026-11-29T09:58:14.871034+00:00",
  "aviso_bloqueo_enviado": true,
- "fallos_google": 1,
+ "fallos_google": 0,
  "google_vistos": [
+  "50 detenidos en toda barcelona de una presunta red de entrada irregular de migrantes a españa",
+  "50000 entradas vendidas para el sabahbara de champions",
   "a la venta las entradas para el celta  bournemouth",
   "a la venta las entradas para la grada visitante en el madrid  celta",
   "a vueltas con marruecos vox los migrantes y la politización del mundial 2030",
@@ -138,6 +141,7 @@
   "españafrancia en mestalla la selección se despedirá del estadio en la nations league",
   "españafrancia en mestalla ya hay fecha y rival para el último partido de la selección en el histórico estadio",
   "españafrancia ya hay fechas y horarios de la eliminatoria con la ida en mestalla",
+  "esto es lo que dice el acta del tenerifeandorra y de la brutal entrada de owono a jesús de miguel el texto completo",
   "euskadivenezuela ya roza el no hay entradas",
   "familias del alumnado del centro educativo de cheste denuncian la falta de profesorado en el grado de emergencias y protección civil  levanteemv",
   "favara se vuelca contra la leucemia infantil y recauda 151963  para la fundación uno entre cien mil  levanteemv",
@@ -146,6 +150,7 @@
   "feijóo si la final del mundial 2030 no es en españa deberíamos retirarnos de la organización",
   "feijóo sobre el mundial 2030 si la final no se juega en españa hay que retirarse de la organización",
   "feijóo y el mundial 2030 retirará a españa de la organización si la final se juega en marruecos",
+  "fifa desembarca en tánger candidata a albergar una semifinal del mundial 2030",
   "fifa examina las sedes del mundial 2030 y españa teme perder estadios en el reparto final",
   "fifa multiplicó por cinco la recaudación por entradas del mundial 2026 us5100 millones y un negocio récord de us15000 millones",
   "fifa ya está en españa para examinar las sedes del mundial 2030",
@@ -240,6 +245,7 @@
   "san sebastián exige respuestas a la fifa para ser sede del mundial 2030 donostia no se pone a su servicio",
   "santiago abascal claro sobre la organización del mundial 2030 con marruecos españa no puede colaborar mientras ceuta esté invadida",
   "scaloni renovó con la afa hasta 2030 y seguirá al frente de la selección",
+  "scaloni renovó su contrato y seguirá al frente de la selección argentina hasta el mundial 2030",
   "scaloni seleccionador de argentina hasta el mundial 2030",
   "se agotan las primeras entradas para la final de la sudamericana entre boca y atlético mineiro",
   "se confirmaron las sedes de los amistosos que jugará la selección argentina ante uruguay y costa rica",
@@ -255,5 +261,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-11",
- "comprobaciones_mes": 7
+ "comprobaciones_mes": 8
 }
