@@ -1,5 +1,5 @@
 {
- "fallos": 13,
+ "fallos": 14,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -44,6 +44,7 @@
   "jordi-pesquer-un-talento-con-las-ideas-claras",
   "la-copa-de-la-reina-iberdrola-completa-su-cuadro-de-octavos-de-final",
   "la-copa-del-mundo-llega-cuenca-de-la-mano-de-la-real-federacion-espanola-de-futbol",
+  "la-jornada-13-deja-movimientos-en-la-clasificacion-de-los-cinco-grupos-de-segunda",
   "la-real-sociedad-b-remonta-ante-la-fundacion-canaria-cd-tenerife-en-su-encuentro-aplazado",
   "la-rfef-contara-con-el-presupuesto-mas-alto-de-la-historia-de-433-millones-gracias-la",
   "la-rfef-superara-los-50-millones-de-euros-netos-de-ayudas-sus-federaciones-territoriales",
@@ -70,12 +71,13 @@
   "sonia-bermudez-el-ambiente-ha-sidfo-espectacular",
   "sonia-bermudez-sera-una-gran-tarde-de-futbol-en-el-reino",
   "tarde-de-suenos-y-estrenos-en-leon-3-0",
+  "todo-listo-para-la-primera-eliminatoria",
   "triunfos-sobre-la-bocina",
   "ultimo-entrenamiento-antes-de-viajar-leon",
   "un-illes-balears-palma-futsal-de-record",
   "uzbekistan-sera-el-rival-de-espana-en-dieciseisavos"
  ],
- "ultima": "2026-11-29T18:36:29.515491+00:00",
+ "ultima": "2026-11-30T00:45:11.660936+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -106,6 +108,7 @@
   "cuándo salen las entradas para el españa  francia de cuartos de final de la liga de las naciones",
   "de los entrenos en cheste a los conciertos en la marina sur  levanteemv",
   "de tres a cinco euros y fila 0 por bizum las entradas para la gran gala de navidad de ciudad real salen a la venta para el próximo 12 de diciembre en el teatro municipal quijano",
+  "del sáhara al mundial 2030 unas elecciones españolas con implicaciones estratégicas para marruecos",
   "dos partidos de sanción a braulio vázquez por el incidente en el túnel de vestuarios de mestalla ante el real madrid  levanteemv",
   "ecuador vs costa rica en el atahualpa precios y cómo comprar las entradas",
   "el camp nou posible sede de la final del mundial 2030",
@@ -272,5 +275,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-11",
- "comprobaciones_mes": 9
+ "comprobaciones_mes": 10
 }
