@@ -1,5 +1,5 @@
 {
- "fallos": 14,
+ "fallos": 15,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -28,6 +28,7 @@
   "el-trofeo-de-los-campeones-se-exhibe-en-la-tierra-de-quien-nos-regalo-nuestra-segunda",
   "elpozo-ciudad-de-murcia-mete-al-barca-atletic-en-la-zona-de-descenso",
   "en-vivo-jornada-de-duelos-directos",
+  "ence-marin-futsal-ae-penya-esplugues-y-coviran-uapo-granada-fs-lideres-en-solitario",
   "erase-una-vez-en-america-el-comic-oficial-que-cuenta-la-historia-de-nuestra-segunda",
   "espana-cerrara-ante-francia-mas-de-un-siglo-de-historia-en-mestalla",
   "espana-completa-su-segundo-entrenamiento-en-las-rozas",
@@ -38,6 +39,7 @@
   "futbol-calle-20-promueve-la-inclusion-y-la-convivencia-traves-del-futbol-en-barcelona-y",
   "goleada-del-lider-y-remontada-extremis-del-vigente-campeon",
   "hernan-perez-cita-26-jugadores-para-la-ultima-concentracion-de-2026",
+  "illes-balears-palma-futsal-primer-clasificado-para-la-copa-de-espana-de-sm-el-rey-2027",
   "j11-partido-aecs-l-hospitalet-ae-penya-esplugues",
   "j11-partido-rayo-majadahonda-fsf-almagro-fsf",
   "j11-partido-sala-5-martorell-futsal-mataro",
@@ -50,6 +52,7 @@
   "la-rfef-superara-los-50-millones-de-euros-netos-de-ayudas-sus-federaciones-territoriales",
   "la-rfef-y-breitling-celebran-la-segunda-estrella-con-una-edicion-especial-del-reloj",
   "la-rffm-celebra-el-dia-del-entrenador-en-un-acto-que-se-reconoce-la-trayectoria-de-luis",
+  "la-seleccion-afronta-su-primer-duelo-vida-o-muerte",
   "la-seleccion-espanola-ya-esta-en-leon",
   "la-seleccion-vuelve-a-abrir-sus-puertas-a-la-aficion",
   "laia-codina-quiero-ser-mejor-futbolista-cada-dia",
@@ -77,7 +80,7 @@
   "un-illes-balears-palma-futsal-de-record",
   "uzbekistan-sera-el-rival-de-espana-en-dieciseisavos"
  ],
- "ultima": "2026-11-30T00:45:11.660936+00:00",
+ "ultima": "2026-11-30T09:05:32.096987+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -243,6 +246,7 @@
   "netflix lidera la batalla por los derechos del mundial 2030 para estados unidos  señal news",
   "nuevo formato de las eliminatorias 2030 conmebol alista revolucionario cambio al estilo liga de naciones",
   "oficial mestalla acogerá en marzo el partido de los campeones del mundo ante francia",
+  "operativo de seguridad en flow fest culmina con 11 detenidos por reventa de boletos",
   "paco lloret los números del valencia en casa son los peores de la historia  levanteemv",
   "partidazo de la selección para despedirse de mestalla españa se enfrentará a la francia de zidane en los cuartos de final de la nations league",
   "patrón del fútbol español asegura que no es negociable que la final del mundial 2030 sea fuera de españa",
@@ -275,5 +279,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-11",
- "comprobaciones_mes": 10
+ "comprobaciones_mes": 11
 }
