@@ -1,5 +1,5 @@
 {
- "fallos": 24,
+ "fallos": 25,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -15,6 +15,7 @@
   "cronica-espana-serbia-sub-19-futsal-love-serbia",
   "cronica-gales-espana-0-4-pleno-victorias-primeras-de-grupo",
   "cronica-paises-bajos-espana-futsal-love-serbia",
+  "cronica-portugal-espana-futsal-love-serbia-sub-19",
   "cuarta-edicion-del-torneo-ciudad-del-futbol",
   "cuestion-de-dinamicas",
   "david-gordo-el-grupo-nos-obliga-estar-al-maximo-desde-el-inicio",
@@ -44,6 +45,7 @@
   "el-barca-y-elpozo-murcia-costa-calida-avanzan-cuartos-de-final-de-la-champions",
   "el-campeon-salva-los-muebles-ante-poio-y-la-ad-ceuta-sale-del-descenso",
   "el-destiny-en-sus-manos",
+  "el-illes-balears-palma-futsal-sigue-buscando-un-torneo-apertura-perfecto",
   "el-mes-de-diciembre-decidira-el-torneo-apertura",
   "el-presidente-de-la-rfef-recibe-sm-el-rey-su-llegada-al-estadio-metropolitano",
   "el-sur-seeds-el-ejido-da-la-campanada-en-murcia",
@@ -115,6 +117,7 @@
   "luis-de-la-fuente-el-recorrido-de-la-seleccion-es-muy-largo-y-nos-quedan-muchos-volumenes",
   "maria-mendez-siempre-es-especial-volver-a-riazor",
   "mas-de-siete-mil-jovenes-disfrutan-del-trofeo-mundialista-en-santiago-de-compostela",
+  "melilla-cd-torreblanca-atletico-navalcarnero-y-castro-bloques-cando-se-reafirman-en-la",
   "mon-barreiro-da-la-lista-de-la-sub-17-para-los-entrenamientos-de-diciembre",
   "mundial-sub-17-espana-uzbekistan",
   "murcia-recibe-la-exposicion-reyes-del-mundo",
@@ -136,6 +139,7 @@
   "resumenes-el-illes-balears-palma-futsal-mas-lider",
   "resumenes-jornada-de-duelos-directos-y-goles",
   "resumenes-la-decima-fecha-del-torneo-clausura-en-juego",
+  "resumenes-la-jornada-10-de-la-primera-fs-iberdrola-al-detalle",
   "resumenes-undecima-jornada-del-torneo-apertura",
   "rosco-adn-futsal-mataro",
   "selecciones-de-futbol-playa",
@@ -160,7 +164,7 @@
   "uzbekistan-sera-el-rival-de-espana-en-dieciseisavos",
   "victoria-golazo-limpio-del-castro-bloques-cando"
  ],
- "ultima": "2026-12-05T13:32:06.236216+00:00",
+ "ultima": "2026-12-05T21:27:31.970698+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -183,6 +187,7 @@
   "argentinaalemania ya se venden las entradas para la reinauguración del estadio único de la plata",
   "así quedan las sedes para el mundial 2030 tras la renuncia de donostia",
   "atasco a la entrada de toledo por un conductor indispuesto que ha sido atendido en el puente de la a42",
+  "barcelona acogerá el worldpride 2030 tras arrasar en la votación internacional",
   "barcelona aprieta por la final del mundial 2030 el spotify camp nou es el mejor estadio de europa",
   "barcelona se postula para la gran final del mundial 2030 la rfef ve opciones para el camp nou",
   "bernabéu acumula interrogantes frente a marruecos en la carrera por la final del mundial 2030",
@@ -329,6 +334,7 @@
   "la pregunta de feijóo sobre el mundial 2030 que responden sánchez y abascal la final en españa sí o no",
   "la psicología explica qué significa que alguien guarde tickets entradas o recibos antiguos durante años",
   "la renuncia de donostia a ser sede del mundial 2030 abre una brecha en el gobierno de pnv y pseee",
+  "la renuncia de san sebastián al mundial 2030 provoca un terremoto político en euskadi el traje de alcalde le queda grande",
   "la rfef confirma la sede para el españafrancia de los cuartos de la nations league",
   "la rfef confirma que el españa  francia se jugará en mestalla para su adiós",
   "la rfef confirma que españa jugará en mestalla contra francia",
@@ -432,6 +438,7 @@
   "será gratis el bus y el tranvía si el mundial 2030 es en zaragoza la clave está en las entradas",
   "sorteo 2 entradas dobles oliver twist 2312",
   "sorteo bonoloto del viernes 20 de noviembre de 2026  levanteemv",
+  "spotify camp nou o bernabéu guerra deportiva y política entre barcelona y madrid por la final del mundial 2030",
   "sánchez sobre la final del mundial de 2030 siendo del atlético a mí me gustaría que fuera en el wanda",
   "tavernes  valencia cf horario y dónde ver por televisión el partido de la copa del rey  levanteemv",
   "todo está listo comienza el mundial sub 17 y qatar se prepara para la fiesta del fútbol",
@@ -448,5 +455,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 8
+ "comprobaciones_mes": 9
 }
