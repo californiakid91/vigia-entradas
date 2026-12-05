@@ -1,5 +1,5 @@
 {
- "fallos": 22,
+ "fallos": 23,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -134,6 +134,7 @@
   "selecciones-de-futbol-playa",
   "sidi-omar-no-se-trata-solo-de-ganar-titulos-sino-de-dejar-un-camino-para-las-que-vienen",
   "sonia-bermudez-el-ambiente-ha-sidfo-espectacular",
+  "sonia-bermudez-ojala-2027-venga-cargado-de-exitos",
   "sonia-bermudez-queremos-redondear-este-anyo-tan-bonito",
   "sonia-bermudez-sera-una-gran-tarde-de-futbol-en-el-reino",
   "tarde-de-suenos-y-estrenos-en-leon-3-0",
@@ -150,7 +151,7 @@
   "uzbekistan-sera-el-rival-de-espana-en-dieciseisavos",
   "victoria-golazo-limpio-del-castro-bloques-cando"
  ],
- "ultima": "2026-12-04T23:10:44.931928+00:00",
+ "ultima": "2026-12-05T04:21:16.142843+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -431,5 +432,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 6
+ "comprobaciones_mes": 7
 }
