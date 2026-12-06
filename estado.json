@@ -1,5 +1,5 @@
 {
- "fallos": 27,
+ "fallos": 28,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -20,6 +20,7 @@
   "cuarta-edicion-del-torneo-ciudad-del-futbol",
   "cuestion-de-dinamicas",
   "david-gordo-el-grupo-nos-obliga-estar-al-maximo-desde-el-inicio",
+  "definido-el-camino-de-espana-hacia-la-euro-2028",
   "derrota-por-la-minima-que-no-empata-un-historico-2026",
   "designaciones-definidos-los-arbitros-que-dirigiran-la-jornada-13-de-la-temporada-202627-0",
   "designaciones-definidos-los-arbitros-que-dirigiran-la-jornada-14-de-la-temporada-202627",
@@ -27,11 +28,13 @@
   "designaciones-definidos-los-arbitros-que-dirigiran-la-jornada-15-de-la-temporada-202627",
   "designaciones-estos-son-los-arbitros-para-el-partido-del-lunes-30-de-noviembre-en-primera",
   "designaciones-estos-son-los-arbitros-para-el-partido-del-lunes-30-de-noviembre-en-segunda",
+  "designaciones-estos-son-los-arbitros-para-el-partido-del-lunes-7-de-diciembre-en-primera",
   "designaciones-estos-son-los-arbitros-para-el-partido-del-viernes-27-de-noviembre-en-0",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-domingo-29-de-noviembre-en",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-domingo-29-de-noviembre-en-0",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-domingo-6-de-diciembre-en",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-domingo-6-de-diciembre-en-0",
+  "designaciones-estos-son-los-arbitros-para-los-partidos-del-lunes-7-de-diciembre-en-segunda",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-martes-1-de-la-segunda",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-miercoles-2-de-diciembre-en",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-miercoles-2-de-la-segunda",
@@ -168,7 +171,7 @@
   "uzbekistan-sera-el-rival-de-espana-en-dieciseisavos",
   "victoria-golazo-limpio-del-castro-bloques-cando"
  ],
- "ultima": "2026-12-06T10:51:00.622510+00:00",
+ "ultima": "2026-12-06T18:56:31.764408+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -207,6 +210,7 @@
   "club cipolletti recibe a juventud antoniana cuánto cuestan las entradas para la revancha en la visera",
   "comienza la operación de entrada y amarre del buque med emre en el puerto de cartagena",
   "confirmación oficial mestalla acogerá el partido de españa en la nations league",
+  "conmebol habría definido formato de las eliminatorias rumbo al mundial 2030 cupos y título en disputa",
   "consum prevé aumentar un 15 las ventas de cítricos durante la campaña 20262027  levanteemv",
   "copa mundial 2030 apuestas y pronósticos",
   "costa rica niega la entrada al país a la relatora de la onu francesca albanese por sus vínculos con actos terroristas",
@@ -214,6 +218,7 @@
   "cuándo salen las entradas para el españa  francia de cuartos de final de la liga de las naciones",
   "cuándo salen las entradas para la semifinal de river contra independiente en el monumental",
   "cuánto cuesta ir al mundial 2030 lo que eeuu enseña a los aficionados",
+  "cómo españa dejó al descubierto el atraco de la fifa con el mundial 2030",
   "de la peor entrada de la temporada a la mejor en cuatro días",
   "de los entrenos en cheste a los conciertos en la marina sur  levanteemv",
   "de tres a cinco euros y fila 0 por bizum las entradas para la gran gala de navidad de ciudad real salen a la venta para el próximo 12 de diciembre en el teatro municipal quijano",
@@ -221,6 +226,7 @@
   "donostia renuncia a ser sede del mundial 2030 y bilbao mantiene su candidatura",
   "dos partidos de sanción a braulio vázquez por el incidente en el túnel de vestuarios de mestalla ante el real madrid  levanteemv",
   "ecuador vs costa rica en el atahualpa precios y cómo comprar las entradas",
+  "el alcalde nacionalista de san sebastián retira a anoeta del mundial 2030 por la fortaleza de decidir hemos dicho que no",
   "el athletic habilita la compra online de entradas adaptadas en san mamés",
   "el buque med emre llega a cartagena comienza la operación de entrada y amarre en el puerto",
   "el bus y el tranvía serán gratis en zaragoza para quienes tengan entradas para los partidos del mundial 2030",
@@ -310,6 +316,7 @@
   "gran canaria quema etapas en su camino al mundial 2030",
   "hijos de la ruina reúne a natos y waor y recycled j las entradas ya están a la venta",
   "hinchas de cobreloa agotan 6 mil entradas en 25 minutos para la gran final de primera b ante san luis",
+  "impunidad fiscal sin inversión de fifa y control del calendario por qué ya 3 ciudades de españa renuncia",
   "inseguridad en los pueblos  levanteemv",
   "javier aguirre y braulio vázquez hacen fuerza para levantar el ánimo en el valencia cf  levanteemv",
   "josé soriano toma posesión como decano del colegio de abogados de valencia para un segundo mandato  levanteemv",
@@ -429,10 +436,12 @@
   "rodríguez piris y el mundial 2030 de pádel en españa por qué no soñar",
   "salen a la venta las entradas para el concierto de ultraligera en el coliseum de a coruña",
   "san luis vs cobreloa cambió el horario de la final",
+  "san sebastián abandona la carrera por el mundial 2030 y agrava los problemas de la candidatura española",
   "san sebastián exige respuestas a la fifa para ser sede del mundial 2030 donostia no se pone a su servicio",
   "san sebastián renuncia a ser sede del mundial 2030",
   "san sebastián renuncia a ser sede del mundial 2030 disputado en españa",
   "san sebastián renuncia a ser sede del mundial 2030 tras comunicar su negativa a la fifa",
+  "san sebastián renuncia a ser sede del mundial 2030 tras comunicar su negativa a la fifa  fútbol  deportes",
   "san sebastián renuncia a ser sede del mundial 2030 y bilbao mantiene su plan de cuatro partidos en san mamés",
   "san sebastián renuncia al mundial 2030 acusa a la fifa de exigir un cheque en blanco y zaragoza desmiente sus argumentos",
   "santiago abascal claro sobre la organización del mundial 2030 con marruecos españa no puede colaborar mientras ceuta esté invadida",
@@ -462,5 +471,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 11
+ "comprobaciones_mes": 12
 }
