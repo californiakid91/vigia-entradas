@@ -1,5 +1,5 @@
 {
- "fallos": 25,
+ "fallos": 26,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -8,6 +8,7 @@
   "al-calor-de-la-emocion-de-segunda-federacion",
   "asaltar-riazor-antes-de-bajar-el-telon-de-un-gran-ano",
   "audios-de-las-revisiones-var-de-la-14a-jornada-en-primera-division-de-la-temporada-202627",
+  "audios-de-las-revisiones-var-de-la-15a-jornada-en-primera-division-de-la-temporada-202627",
   "audios-de-las-revisiones-var-de-la-16a-jornada-en-segunda-division-de-la-temporada-202627",
   "cambio-en-la-lista-de-jesus-velasco-para-el-partido-en-macedonia-del-norte",
   "cecilia-marcos-firma-un-debut-sonado-con-la-seleccion",
@@ -51,6 +52,7 @@
   "el-sur-seeds-el-ejido-da-la-campanada-en-murcia",
   "el-sur-seeds-el-ejido-sorprende-propios-y-extranos",
   "el-trofeo-de-los-campeones-se-exhibe-en-la-tierra-de-quien-nos-regalo-nuestra-segunda",
+  "el-zambu-cfs-pinatar-cerramientos-abatibles-saca-tajada-de-la-duodecima-jornada",
   "eloi-gomez-se-luce-en-una-noche-decisiva",
   "elpozo-ciudad-de-murcia-mete-al-barca-atletic-en-la-zona-de-descenso",
   "en-vivo-jornada-de-duelos-directos",
@@ -164,7 +166,7 @@
   "uzbekistan-sera-el-rival-de-espana-en-dieciseisavos",
   "victoria-golazo-limpio-del-castro-bloques-cando"
  ],
- "ultima": "2026-12-05T21:27:31.970698+00:00",
+ "ultima": "2026-12-06T02:36:26.948652+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -208,6 +210,7 @@
   "cuándo juega españa contra francia en la liga de naciones 2027 fechas horarios y dónde se disputan los cu",
   "cuándo salen las entradas para el españa  francia de cuartos de final de la liga de las naciones",
   "cuándo salen las entradas para la semifinal de river contra independiente en el monumental",
+  "cuánto cuesta ir al mundial 2030 lo que eeuu enseña a los aficionados",
   "de la peor entrada de la temporada a la mejor en cuatro días",
   "de los entrenos en cheste a los conciertos en la marina sur  levanteemv",
   "de tres a cinco euros y fila 0 por bizum las entradas para la gran gala de navidad de ciudad real salen a la venta para el próximo 12 de diciembre en el teatro municipal quijano",
@@ -327,6 +330,7 @@
   "la guardia civil no descarta otra entrada masiva en ceuta",
   "la guardia civil no descarta otra entrada masiva en ceuta promovida por marruecos para conseguir el mundial",
   "la huelga marruecos y la final del mundial 2030 españa frente a su propio reflejo",
+  "la lección del mundial de 2026 lo que la fifa gana y las ciudades arriesgan",
   "la letra pequeña de las exigencias de la fifa cerrar el acceso a hospitales y el topo de anoeta",
   "la mejor y peor entrada a san mamés en solo siete días",
   "la plantilla del valencia cf se despide de mestalla  levanteemv",
@@ -455,5 +459,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 9
+ "comprobaciones_mes": 10
 }
