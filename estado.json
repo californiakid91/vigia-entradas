@@ -1,5 +1,5 @@
 {
- "fallos": 26,
+ "fallos": 27,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -46,6 +46,7 @@
   "el-barca-y-elpozo-murcia-costa-calida-avanzan-cuartos-de-final-de-la-champions",
   "el-campeon-salva-los-muebles-ante-poio-y-la-ad-ceuta-sale-del-descenso",
   "el-destiny-en-sus-manos",
+  "el-illes-balears-palma-futsal-hace-historia-con-11-victorias-consecutivas",
   "el-illes-balears-palma-futsal-sigue-buscando-un-torneo-apertura-perfecto",
   "el-mes-de-diciembre-decidira-el-torneo-apertura",
   "el-presidente-de-la-rfef-recibe-sm-el-rey-su-llegada-al-estadio-metropolitano",
@@ -94,6 +95,7 @@
   "la-copa-del-mundo-llega-cuenca-de-la-mano-de-la-real-federacion-espanola-de-futbol",
   "la-copa-reivindica-la-grandeza-de-lo-imprevisible",
   "la-copa-ya-tiene-enfrentamientos-de-dieciseisavos",
+  "la-emocion-los-goles-y-los-cambios-en-la-tabla-protagonizan-una-nueva-jornada",
   "la-jornada-13-deja-movimientos-en-la-clasificacion-de-los-cinco-grupos-de-segunda",
   "la-primera-federacion-tendra-presencia-en-los-dieciseisavos-de-copa",
   "la-real-sociedad-b-remonta-ante-la-fundacion-canaria-cd-tenerife-en-su-encuentro-aplazado",
@@ -166,7 +168,7 @@
   "uzbekistan-sera-el-rival-de-espana-en-dieciseisavos",
   "victoria-golazo-limpio-del-castro-bloques-cando"
  ],
- "ultima": "2026-12-06T02:36:26.948652+00:00",
+ "ultima": "2026-12-06T10:51:00.622510+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -182,6 +184,7 @@
   "actualización de la lista de estadios de españa en el mundial 2030 tras la renuncia de san sebastián",
   "ada colau deja de lado al real madrid al hablar de la final del mundial 2030 me encantaría que fuera en el camp nou",
   "aday mara ko por lesión en miami hace balance de su entrada en la nba la verdad que el primer mes no me puedo quejar",
+  "adiós al vallado y las zonas de tierra el estadio de la cartuja de sevilla luce accesos renovados para el betis los conciertos y el mundial 2030",
   "aguirre danos una alegría  levanteemv",
   "alex padilla y la dura competencia para cumplir su sueño de jugar el mundial 2030",
   "anomalías detectadas por el pp en las elecciones de melilla tras ganar el psoe",
@@ -459,5 +462,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 10
+ "comprobaciones_mes": 11
 }
