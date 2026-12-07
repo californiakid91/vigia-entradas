@@ -1,5 +1,5 @@
 {
- "fallos": 28,
+ "fallos": 29,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -10,6 +10,7 @@
   "audios-de-las-revisiones-var-de-la-14a-jornada-en-primera-division-de-la-temporada-202627",
   "audios-de-las-revisiones-var-de-la-15a-jornada-en-primera-division-de-la-temporada-202627",
   "audios-de-las-revisiones-var-de-la-16a-jornada-en-segunda-division-de-la-temporada-202627",
+  "audios-de-las-revisiones-var-de-la-17a-jornada-en-segunda-division-de-la-temporada-202627",
   "cambio-en-la-lista-de-jesus-velasco-para-el-partido-en-macedonia-del-norte",
   "cecilia-marcos-firma-un-debut-sonado-con-la-seleccion",
   "convocatoria-de-jesus-velasco-para-el-partido-en-macedonia-del-norte",
@@ -114,6 +115,7 @@
   "la-seleccion-afronta-su-primer-duelo-vida-o-muerte",
   "la-seleccion-espanola-ya-esta-en-leon",
   "la-seleccion-vuelve-a-abrir-sus-puertas-a-la-aficion",
+  "la-seleccion-ya-esta-concentrada-en-skopje",
   "la-sub-19-debuta-en-el-torneo-futsal-love-serbia-ante-paises-bajos",
   "laia-codina-quiero-ser-mejor-futbolista-cada-dia",
   "laliga-en-colaboracion-con-el-comite-de-entrenadores-de-la-rfef-celebra-una-nueva-jornada",
@@ -135,6 +137,7 @@
   "previa-la-champions-league-no-espera-nadie",
   "previa-partido-inedito-ilusion-intacta",
   "proximidad-y-emocion-la-espera-de-los-campeones",
+  "punto-para-una-batalla-por-las-semifinales",
   "queremos-volver-ganar-la-nations",
   "quinteto-ideal-de-la-jornada-10-en-la-liga-prime-futsal",
   "rafael-louzan-encabeza-los-actos-institucionales-con-motivo-del-espana-venezuela",
@@ -171,7 +174,7 @@
   "uzbekistan-sera-el-rival-de-espana-en-dieciseisavos",
   "victoria-golazo-limpio-del-castro-bloques-cando"
  ],
- "ultima": "2026-12-06T18:56:31.764408+00:00",
+ "ultima": "2026-12-07T01:00:14.833870+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -190,6 +193,7 @@
   "adiós al vallado y las zonas de tierra el estadio de la cartuja de sevilla luce accesos renovados para el betis los conciertos y el mundial 2030",
   "aguirre danos una alegría  levanteemv",
   "alex padilla y la dura competencia para cumplir su sueño de jugar el mundial 2030",
+  "anoeta la rosaleda riazor por qué estos estadios han renunciado al mundial 2030",
   "anomalías detectadas por el pp en las elecciones de melilla tras ganar el psoe",
   "argentina se mide ante alemania en la plata",
   "argentinaalemania ya se venden las entradas para la reinauguración del estadio único de la plata",
@@ -298,6 +302,7 @@
   "feijóo dice que españa debe renunciar a organizar el mundial 2030 si la final es en marruecos",
   "feijóo exige a sánchez que asegure la final del mundial 2030 en españa y el presidente apuesta por el bernabéu",
   "feijóo promete desde el hierro reformar las leyes para devolver a los menores migrantes  levanteemv",
+  "feijóo reclama para españa la final del mundial 2030 y acusa al gobierno de no haberla negociado",
   "feijóo si la final del mundial 2030 no es en españa deberíamos retirarnos de la organización",
   "feijóo sobre el mundial 2030 si la final no se juega en españa hay que retirarse de la organización",
   "feijóo y el mundial 2030 retirará a españa de la organización si la final se juega en marruecos",
@@ -443,6 +448,7 @@
   "san sebastián renuncia a ser sede del mundial 2030 tras comunicar su negativa a la fifa",
   "san sebastián renuncia a ser sede del mundial 2030 tras comunicar su negativa a la fifa  fútbol  deportes",
   "san sebastián renuncia a ser sede del mundial 2030 y bilbao mantiene su plan de cuatro partidos en san mamés",
+  "san sebastián renuncia a ser sede del mundial 2030 y carga contra la fifa nos exigen un cheque en blanco",
   "san sebastián renuncia al mundial 2030 acusa a la fifa de exigir un cheque en blanco y zaragoza desmiente sus argumentos",
   "santiago abascal claro sobre la organización del mundial 2030 con marruecos españa no puede colaborar mientras ceuta esté invadida",
   "santiago abascal líder de vox sobre el mundial 2030 no concibo organizarlo con marruecos si reclaman ceuta y melilla",
@@ -471,5 +477,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 12
+ "comprobaciones_mes": 13
 }
