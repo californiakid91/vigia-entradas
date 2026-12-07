@@ -1,5 +1,5 @@
 {
- "fallos": 29,
+ "fallos": 30,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -64,6 +64,7 @@
   "en-vivo-la-jornada-10-de-la-primera-fs-iberdrola-al-detalle",
   "ence-marin-futsal-ae-penya-esplugues-y-coviran-uapo-granada-fs-lideres-en-solitario",
   "erase-una-vez-en-america-el-comic-oficial-que-cuenta-la-historia-de-nuestra-segunda",
+  "espana-argentina-otro-capitulo-de-un-duelo-mundial",
   "espana-cerrara-ante-francia-mas-de-un-siglo-de-historia-en-mestalla",
   "espana-completa-su-segundo-entrenamiento-en-las-rozas",
   "espana-conocera-este-domingo-su-camino-hacia-la-euro-2028",
@@ -101,6 +102,7 @@
   "la-copa-ya-tiene-enfrentamientos-de-dieciseisavos",
   "la-emocion-los-goles-y-los-cambios-en-la-tabla-protagonizan-una-nueva-jornada",
   "la-jornada-13-deja-movimientos-en-la-clasificacion-de-los-cinco-grupos-de-segunda",
+  "la-medalla-del-bronce-del-mundial-femenino-cumple-un-ano",
   "la-primera-federacion-tendra-presencia-en-los-dieciseisavos-de-copa",
   "la-real-sociedad-b-remonta-ante-la-fundacion-canaria-cd-tenerife-en-su-encuentro-aplazado",
   "la-rfef-contara-con-el-presupuesto-mas-alto-de-la-historia-de-433-millones-gracias-la",
@@ -122,6 +124,7 @@
   "leon-nos-mueve-reune-casi-un-centenar-de-profesionales-en-torno-la-preparacion-fisica-en",
   "liderato-consistente-en-una-jornada-de-victorias-sobre-la-bocina",
   "los-horarios-de-la-jornada-11-de-segunda-federacion",
+  "los-lideratos-se-consolidan-en-la-segunda-division",
   "los-mejores-goles-y-las-mejores-paradas-de-la-jornada-10-0",
   "luis-de-la-fuente-el-recorrido-de-la-seleccion-es-muy-largo-y-nos-quedan-muchos-volumenes",
   "maria-mendez-siempre-es-especial-volver-a-riazor",
@@ -135,6 +138,7 @@
   "otro-capitulo-memorable-de-la-copa-del-rey-mapfre",
   "pedri-sobre-adidas-adipure-las-botas-de-futbol-de-cuero-para-el-control-el-primer-toque-y",
   "previa-la-champions-league-no-espera-nadie",
+  "previa-la-primera-fs-iberdrola-afronta-una-undecima-jornada-repleta-de-duelos-decisivos",
   "previa-partido-inedito-ilusion-intacta",
   "proximidad-y-emocion-la-espera-de-los-campeones",
   "punto-para-una-batalla-por-las-semifinales",
@@ -174,7 +178,7 @@
   "uzbekistan-sera-el-rival-de-espana-en-dieciseisavos",
   "victoria-golazo-limpio-del-castro-bloques-cando"
  ],
- "ultima": "2026-12-07T01:00:14.833870+00:00",
+ "ultima": "2026-12-07T09:42:17.756363+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -426,6 +430,7 @@
   "patrón del fútbol español asegura que no es negociable que la final del mundial 2030 sea fuera de españa",
   "pedro sánchez la lía en el debate con el mundial 2030 e indigna por igual a atléticos y culés",
   "perú vs panamá se habilitaron las entradas para el amistoso en cusco",
+  "philippe diallo enciende la batalla por la final del mundial 2030 y españa se arma con el nuevo escenario",
   "portugal destaca el potencial económico de marruecos y su papel como puerta de entrada a áfrica",
   "preventa 31 minutos en el claro arena a qué hora empieza y dónde comprar entradas",
   "puente del centenario se40 tren al aeropuerto o el mundial 2030 los retos del nuevo gobierno de feijóo en sevilla",
@@ -473,9 +478,10 @@
   "xavier garcía albiol sobre que españa renuncie al mundial 2030 si la final se disputa en marruecos en lugar de en nuestro país totalmente de acuerdo",
   "ximo puig celebra la entrada de china en ford y powerco para que proyectos potentes continúen en la comunitat",
   "xunta y diputación rechazan reunirse esta semana en vigo por el mundial 2030 y piden hacerlo después de las elecciones del 29n",
+  "ya a la venta las entradas para ver a la selección española en riazor con precios que parten de los 375 euros",
   "ya hay fecha y hora para el españa  francia de la nations league en mestalla cuándo salen las entradas a la venta  levanteemv",
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 13
+ "comprobaciones_mes": 14
 }
