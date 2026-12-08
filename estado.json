@@ -1,5 +1,5 @@
 {
- "fallos": 31,
+ "fallos": 32,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -64,6 +64,7 @@
   "el-zambu-cfs-pinatar-cerramientos-abatibles-saca-tajada-de-la-duodecima-jornada",
   "eloi-gomez-se-luce-en-una-noche-decisiva",
   "elpozo-ciudad-de-murcia-mete-al-barca-atletic-en-la-zona-de-descenso",
+  "en-directo-undecima-fecha-de-la-primera-fs-iberdrola",
   "en-vivo-jornada-de-duelos-directos",
   "en-vivo-la-jornada-10-de-la-primera-fs-iberdrola-al-detalle",
   "ence-marin-futsal-ae-penya-esplugues-y-coviran-uapo-granada-fs-lideres-en-solitario",
@@ -188,7 +189,7 @@
   "ventajas-importantes-y-maxima-igualdad-en-la-zona-alta-de-segunda-federacion",
   "victoria-golazo-limpio-del-castro-bloques-cando"
  ],
- "ultima": "2026-12-07T23:19:38.371592+00:00",
+ "ultima": "2026-12-08T08:20:02.803531+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -212,6 +213,7 @@
   "argentina se mide ante alemania en la plata",
   "argentinaalemania ya se venden las entradas para la reinauguración del estadio único de la plata",
   "así quedan las sedes para el mundial 2030 tras la renuncia de donostia",
+  "así sería el mundial 2030 en valencia estadio alameda y paterna",
   "atasco a la entrada de toledo por un conductor indispuesto que ha sido atendido en el puente de la a42",
   "audi prepara nueva unidad de f1 para 2028 y busca el título",
   "barcelona acogerá el worldpride 2030 tras arrasar en la votación internacional",
@@ -253,6 +255,7 @@
   "el celta pone a la venta casi 600 entradas adicionales para el partido ante el saintgilloise",
   "el circuit ricardo tormo saca a la venta las entradas de los motogp awards  levanteemv",
   "el cta explica la falta de maffeo a mbappé en el valencia  real madrid  levanteemv",
+  "el diccionario general de la lengua valenciana incorpora audios de 75800 entradas tras 634 horas de trabajo",
   "el españafrancia de la nations league para el 25 de marzo en mestalla",
   "el estafador de las entradas falsas de estopa en valncia ya en libertad pagaba una comisión a los dos colaboradores por captar ventas  levanteemv",
   "el exdelegado del gobierno de ceuta asegura ante la juez que el cni no informó de una invasión",
@@ -309,6 +312,7 @@
   "españafrancia en mestalla la selección se despedirá del estadio en la nations league",
   "españafrancia en mestalla ya hay fecha y rival para el último partido de la selección en el histórico estadio",
   "españafrancia ya hay fechas y horarios de la eliminatoria con la ida en mestalla",
+  "estados unidos está enamorado del futbol o sólo del negocio",
   "esto es lo que dice el acta del tenerifeandorra y de la brutal entrada de owono a jesús de miguel el texto completo",
   "europa league la juventus envía 2100 entradas a la real",
   "euskadivenezuela ya roza el no hay entradas",
@@ -345,6 +349,7 @@
   "impunidad fiscal sin inversión de fifa y control del calendario por qué ya 3 ciudades de españa renuncia",
   "inseguridad en los pueblos  levanteemv",
   "javier aguirre y braulio vázquez hacen fuerza para levantar el ánimo en el valencia cf  levanteemv",
+  "jennifer lópez en icónica occident sevilla fest 2027 las entradas salen a la venta el 9 de diciembre",
   "josé soriano toma posesión como decano del colegio de abogados de valencia para un segundo mandato  levanteemv",
   "juanma castaño sobre el debate a cuatro y la final del mundial 2030 en españa la trampa de feijóo iba por otro lado y pedro sánchez ha pisado otro cepo",
   "junta y ayuntamiento aportan 96 millones para mejoras en el estadio de la cartuja de cara al mundial 2030",
@@ -503,5 +508,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 15
+ "comprobaciones_mes": 16
 }
