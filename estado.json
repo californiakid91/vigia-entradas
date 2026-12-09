@@ -1,5 +1,5 @@
 {
- "fallos": 33,
+ "fallos": 34,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -12,6 +12,7 @@
   "audios-de-las-revisiones-var-de-la-16a-jornada-en-segunda-division-de-la-temporada-202627",
   "audios-de-las-revisiones-var-de-la-17a-jornada-en-segunda-division-de-la-temporada-202627",
   "cambio-en-la-lista-de-jesus-velasco-para-el-partido-en-macedonia-del-norte",
+  "cd-leganes-fs-mrb-fs-mostoles-esperado-derbi-madrileno-en-futsal-rfef",
   "cecilia-marcos-firma-un-debut-sonado-con-la-seleccion",
   "clone-espana-sella-su-pase-cuartos-1-0",
   "convocatoria-de-jesus-velasco-para-el-partido-en-macedonia-del-norte",
@@ -21,6 +22,7 @@
   "cronica-paises-bajos-espana-futsal-love-serbia",
   "cronica-portugal-espana-futsal-love-serbia-sub-19",
   "cronicas-ajustados-marcadores-en-el-arranque-de-la-jornada",
+  "cronicas-el-melilla-cd-torreblanca-aun-mas-lider",
   "cuarta-edicion-del-torneo-ciudad-del-futbol",
   "cuestion-de-dinamicas",
   "david-gordo-el-grupo-nos-obliga-estar-al-maximo-desde-el-inicio",
@@ -107,6 +109,7 @@
   "j11-partido-sala-5-martorell-futsal-mataro",
   "j12-partido-bembrive-fc-meigas",
   "j12-partido-futsal-mataro-zambu-cfs-pinatar",
+  "jesus-velasco-esta-temporada-nos-ha-salido-muy-bien",
   "jesus-velasco-no-podemos-pensar-que-por-ganar-en-brasil-ganaremos-ahora-solo-por-entrar-la",
   "jordi-pesquer-un-talento-con-las-ideas-claras",
   "jornada-de-trabajo-con-los-presidentes-de-los-comites-de-futbol-sala-de-las-federaciones-0",
@@ -138,6 +141,7 @@
   "la-sub-19-debuta-en-el-torneo-futsal-love-serbia-ante-paises-bajos",
   "laia-codina-quiero-ser-mejor-futbolista-cada-dia",
   "laliga-en-colaboracion-con-el-comite-de-entrenadores-de-la-rfef-celebra-una-nueva-jornada",
+  "las-dos-ultimas-jornadas-del-torneo-apertura-tendran-horario-unificado",
   "leon-nos-mueve-reune-casi-un-centenar-de-profesionales-en-torno-la-preparacion-fisica-en",
   "liderato-consistente-en-una-jornada-de-victorias-sobre-la-bocina",
   "los-horarios-de-la-jornada-11-de-segunda-federacion",
@@ -200,7 +204,7 @@
   "ventajas-importantes-y-maxima-igualdad-en-la-zona-alta-de-segunda-federacion",
   "victoria-golazo-limpio-del-castro-bloques-cando"
  ],
- "ultima": "2026-12-08T20:37:24.760192+00:00",
+ "ultima": "2026-12-09T05:02:13.911796+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -524,5 +528,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 17
+ "comprobaciones_mes": 18
 }
