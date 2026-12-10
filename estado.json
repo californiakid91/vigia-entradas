@@ -1,12 +1,14 @@
 {
- "fallos": 35,
+ "fallos": 36,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
+  "a-90-minutos-de-la-gran-final",
   "adidas-presenta-la-nueva-adipure-el-regreso-del-cuero-para-los-creadores-de-juego-mas",
   "aitana-bonmati-volver-disfrutar",
   "al-calor-de-la-emocion-de-segunda-federacion",
   "asaltar-riazor-antes-de-bajar-el-telon-de-un-gran-ano",
+  "audios-de-las-revisiones-var-de-la-13a-jornada-en-segunda-division-de-la-temporada-202627",
   "audios-de-las-revisiones-var-de-la-14a-jornada-en-primera-division-de-la-temporada-202627",
   "audios-de-las-revisiones-var-de-la-15a-jornada-en-primera-division-de-la-temporada-202627",
   "audios-de-las-revisiones-var-de-la-16a-jornada-en-segunda-division-de-la-temporada-202627",
@@ -164,7 +166,9 @@
   "nuevo-dia-de-trabajo-en-las-rozas",
   "o-parrulo-ferrol-revelacion-del-torneo-apertura",
   "otro-capitulo-memorable-de-la-copa-del-rey-mapfre",
+  "palma-futsal-y-barca-se-citan-en-el-partidazo-de-la-jornada",
   "pedri-sobre-adidas-adipure-las-botas-de-futbol-de-cuero-para-el-control-el-primer-toque-y",
+  "poio-se-prepara-para-acoger-la-supercopa-de-espana-femenina",
   "previa-la-champions-league-no-espera-nadie",
   "previa-la-primera-fs-iberdrola-afronta-una-undecima-jornada-repleta-de-duelos-decisivos",
   "previa-partido-inedito-ilusion-intacta",
@@ -186,6 +190,7 @@
   "resumenes-undecima-jornada-del-torneo-apertura",
   "rfefes-retransmitira-el-villarreal-cf-fc-barcelona-b",
   "rosco-adn-futsal-mataro",
+  "sabado-de-derbis-en-segunda-division-femenina",
   "selecciones-de-futbol-playa",
   "sidi-omar-no-se-trata-solo-de-ganar-titulos-sino-de-dejar-un-camino-para-las-que-vienen",
   "sonia-bermudez-el-ambiente-ha-sidfo-espectacular",
@@ -203,6 +208,7 @@
   "ultimos-retoques-antes-de-otra-cita-decisiva",
   "un-debut-de-ensueno-para-sonia-bermudez",
   "un-equipo-llamado-espana-campeones-del-mundo-la-historia-de-la-segunda-estrella-llega-el",
+  "un-equipo-llamado-espana-campeones-del-mundo-ya-ha-visto-la-luz",
   "un-illes-balears-palma-futsal-de-record",
   "un-lasesarre-de-record",
   "una-estrella-para-el-recuerdo",
@@ -212,7 +218,7 @@
   "ventajas-importantes-y-maxima-igualdad-en-la-zona-alta-de-segunda-federacion",
   "victoria-golazo-limpio-del-castro-bloques-cando"
  ],
- "ultima": "2026-12-09T18:50:05.972144+00:00",
+ "ultima": "2026-12-10T07:57:09.475391+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -386,6 +392,7 @@
   "la candidatura de vigo al mundial 2030 desata una guerra política acusaciones entre psoe y pp",
   "la clave no es ahorrar tiempo sino anticiparse a lo que el cliente necesita  levanteemv",
   "la copa del mundo llega a valncia mientras la rfef mantiene la incógnita del partido en mestalla  levanteemv",
+  "la entrada más barata para la final sale 120 mil pesos y los hinchas estallaron",
   "la federación española impulsa al nou mestalla como sede del mundial 2030",
   "la fifa examina el bernabéu para la final del mundial 2030 frente al camp nou y casablanca",
   "la fifa examina el nou mestalla como instalación clave en la candidatura de valencia para el mundial 2030",
@@ -542,5 +549,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 19
+ "comprobaciones_mes": 20
 }
