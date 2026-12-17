@@ -1,5 +1,5 @@
 {
- "fallos": 50,
+ "fallos": 51,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -96,6 +96,7 @@
   "el-barca-mantiene-vivo-el-torneo-apertura",
   "el-barca-y-elpozo-murcia-costa-calida-avanzan-cuartos-de-final-de-la-champions",
   "el-cacereno-villarreal-y-levante-conquistan-las-unicas-victorias-de-la-quinta-jornada",
+  "el-camino-de-espana-hacia-el-mundial-de-2027-ya-tiene-destino-el-salvador",
   "el-campeon-salva-los-muebles-ante-poio-y-la-ad-ceuta-sale-del-descenso",
   "el-coi-elige-al-futsal-entre-los-nueve-deportes-candidatos-ser-olimpicos-en-2032",
   "el-derbi-de-la-region-no-conforma-nadie",
@@ -325,7 +326,7 @@
   "ventajas-importantes-y-maxima-igualdad-en-la-zona-alta-de-segunda-federacion",
   "victoria-golazo-limpio-del-castro-bloques-cando"
  ],
- "ultima": "2026-12-17T18:06:19.532618+00:00",
+ "ultima": "2026-12-17T21:59:06.295318+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -383,6 +384,7 @@
   "chivas vs monterrey boletos cuánto cuestan las entradas en reventa para la semifinal de vuelta",
   "chueca se mantiene en la carrera por el mundial 2030 en zaragoza y reitera que no hay nuevas exigencias de la fifa",
   "club cipolletti recibe a juventud antoniana cuánto cuestan las entradas para la revancha en la visera",
+  "club león recibe fuerte sanción de la fifa",
   "comienza la operación de entrada y amarre del buque med emre en el puerto de cartagena",
   "comienza la segunda fase de venta de entradas para el real zaragozabara así se pueden conseguir",
   "confirmación oficial mestalla acogerá el partido de españa en la nations league",
@@ -668,6 +670,8 @@
   "mundial 2030 fifa conoce en marruecos el resultado de las elecciones españolas",
   "mundial 2030 la fifa confirma el formato y las plazas",
   "mundial 2030 sudamérica tendría ocho cupos con tres plazas directas y dos repechajes",
+  "mundial 2030 uruguay ya tiene su lugar y fifa confirmó los cupos de las eliminatorias",
+  "mundial femenil 2027 cuánto cuestan los boletos para la copa del mundo femenil y en dónde comprarlos",
   "mundial femenino de brasil 2027 rompe récord de venta de entradas",
   "más de mil agentes participan en un macrodispositivo antidroga en barcelona y madrid",
   "más órdenes y un ticket medio más alto en los talleres en red",
@@ -780,5 +784,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 34
+ "comprobaciones_mes": 35
 }
