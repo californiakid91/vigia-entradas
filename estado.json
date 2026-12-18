@@ -1,5 +1,5 @@
 {
- "fallos": 55,
+ "fallos": 56,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -120,6 +120,7 @@
   "el-posado-mas-especial",
   "el-presidente-de-la-rfef-recibe-sm-el-rey-su-llegada-al-estadio-metropolitano",
   "el-proyecto-formacion-itinerante-entrenadores-rfef-aterriza-en-el-rc-deportivo-que-dirige",
+  "el-rc-deportivo-y-el-sevilla-fc-caminan-hacia-los-cuartos-de-final",
   "el-sur-seeds-el-ejido-da-la-campanada-en-murcia",
   "el-sur-seeds-el-ejido-sorprende-propios-y-extranos",
   "el-trofeo-de-los-campeones-se-exhibe-en-la-tierra-de-quien-nos-regalo-nuestra-segunda",
@@ -344,7 +345,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-18T18:18:25.986037+00:00",
+ "ultima": "2026-12-18T22:11:56.601218+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -366,6 +367,7 @@
   "aday mara ko por lesión en miami hace balance de su entrada en la nba la verdad que el primer mes no me puedo quejar",
   "adiós al vallado y las zonas de tierra el estadio de la cartuja de sevilla luce accesos renovados para el betis los conciertos y el mundial 2030",
   "aguirre danos una alegría  levanteemv",
+  "alejandro sanz regresa a españa dónde y cuándo conseguir las entradas para su nueva gira",
   "alerta por la venta fraudulenta de entradas para el españa  francia en mestalla  levanteemv",
   "alertan de una estafa con entradas falsas para ver el españafrancia en mestalla",
   "alex padilla y la dura competencia para cumplir su sueño de jugar el mundial 2030",
@@ -433,6 +435,7 @@
   "dellafuente vende en una hora las entradas para sus cinco conciertos en el movistar arena",
   "detectan webs fraudulentas que ofrecen entradas para el españafrancia en mestalla",
   "dinh bac brilla y ayuda al cahn a acercarse al primer puesto 6 equipos obtienen la entrada especial de la fifa para la copa mundial de 2030",
+  "don omar en panamá fanáticos denuncian fallas en la preventa de boletos",
   "donostia renuncia a ser sede del mundial 2030 y bilbao mantiene su candidatura",
   "dos partidos de sanción a braulio vázquez por el incidente en el túnel de vestuarios de mestalla ante el real madrid  levanteemv",
   "ecuador vs costa rica en el atahualpa precios y cómo comprar las entradas",
@@ -541,6 +544,7 @@
   "fiebre mundialista en brasil 2027 se venden 450 mil boletos en solo tres horas y media",
   "fiestas de quito 2026 artistas fechas y precios de las entradas para el michelada fest",
   "fifa aprueba cupo de repechaje para sudamérica así cambia el camino de chile al mundial 2030",
+  "fifa aprueba histórico número de plazas a conmebol para el mundial 2030",
   "fifa confirma el panorama de méxico rumbo al mundial 2030 cuántos boletos tendrá concacaf",
   "fifa desembarca en tánger candidata a albergar una semifinal del mundial 2030",
   "fifa examina las sedes del mundial 2030 y españa teme perder estadios en el reparto final",
@@ -636,6 +640,7 @@
   "las entradas de riazor para el real madrid se agotan en cinco horas",
   "las exigencias de la fifa que sacuden el mundial 2030 en españa quieren las llaves de las ciudades",
   "las mesas electorales chocan con el gran premio de motogp en cheste  levanteemv",
+  "las premier padel finals de barcelona ya rozan el lleno precios y dónde comprar tus entradas",
   "latam football forum llega a montevideo con invitados de lujo actividades y cómo conseguir las entradas",
   "león arranca con problemas rumbo al clausura 2027 recibe sanción de fifa",
   "lionel scaloni renovó contrato con la selección argentina hasta el mundial 2030",
@@ -706,9 +711,11 @@
   "más de mil agentes participan en un macrodispositivo antidroga en barcelona y madrid",
   "más órdenes y un ticket medio más alto en los talleres en red",
   "mérida registra más de 27 mil atenciones por violencia de género durante 2026",
+  "naranjeros se escapa de la barrida en cajeme",
   "nations league el españafrancia de cuartos de final se jugará en mestalla",
   "naybet manjarín guardado y xisco se suman al partido de leyendas del dépor contra el real madrid",
   "netflix adquiere los derechos de emisión en estados unidos de los mundiales de fútbol de 2030 y 2034",
+  "netflix adquiere los derechos de transmisión en estados unidos de los mundiales 2030 y 2034",
   "netflix gana el partido",
   "netflix lidera la batalla por los derechos del mundial 2030 para estados unidos  señal news",
   "netflix obtiene los derechos de transmisión en estados unidos de los mundiales 2030 y 2034 confirma la fifa",
@@ -818,5 +825,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 39
+ "comprobaciones_mes": 40
 }
