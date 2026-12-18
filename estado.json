@@ -1,5 +1,5 @@
 {
- "fallos": 54,
+ "fallos": 55,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -82,6 +82,8 @@
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-miercoles-16-de-diciembre-de-la",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-miercoles-2-de-diciembre-en",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-miercoles-2-de-la-segunda",
+  "designaciones-estos-son-los-arbitros-para-los-partidos-del-sabado-19-de-diciembre-en",
+  "designaciones-estos-son-los-arbitros-para-los-partidos-del-sabado-19-de-diciembre-en-0",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-sabado-28-de-noviembre-en",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-sabado-28-de-noviembre-en-0",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-sabado-5-de-diciembre-en",
@@ -225,6 +227,7 @@
   "la-rffm-celebra-el-dia-del-entrenador-en-un-acto-que-se-reconoce-la-trayectoria-de-luis",
   "la-segunda-division-cierra-el-ano-con-tres-partidos-televisados-de-gran-nivel",
   "la-segunda-estrella-de-una-generacion-inolvidable",
+  "la-segunda-federacion-despide-el-2026",
   "la-seleccion-afronta-su-primer-duelo-vida-o-muerte",
   "la-seleccion-espanola-ya-esta-en-leon",
   "la-seleccion-femenina-arranca-la-ultima-concentracion-de-2026",
@@ -233,6 +236,7 @@
   "la-sub-17-conoce-su-camino-para-la-ronda-2-del-europeo",
   "la-sub-17-masculina-ya-esta-concentrada-en-noia",
   "la-sub-19-debuta-en-el-torneo-futsal-love-serbia-ante-paises-bajos",
+  "la-ultima-del-ano",
   "la-ultima-y-nos-vamos",
   "laia-codina-quiero-ser-mejor-futbolista-cada-dia",
   "laliga-en-colaboracion-con-el-comite-de-entrenadores-de-la-rfef-celebra-una-nueva-jornada",
@@ -340,7 +344,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-18T13:28:08.610699+00:00",
+ "ultima": "2026-12-18T18:18:25.986037+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -426,6 +430,7 @@
   "de los entrenos en cheste a los conciertos en la marina sur  levanteemv",
   "de tres a cinco euros y fila 0 por bizum las entradas para la gran gala de navidad de ciudad real salen a la venta para el próximo 12 de diciembre en el teatro municipal quijano",
   "del sáhara al mundial 2030 unas elecciones españolas con implicaciones estratégicas para marruecos",
+  "dellafuente vende en una hora las entradas para sus cinco conciertos en el movistar arena",
   "detectan webs fraudulentas que ofrecen entradas para el españafrancia en mestalla",
   "dinh bac brilla y ayuda al cahn a acercarse al primer puesto 6 equipos obtienen la entrada especial de la fifa para la copa mundial de 2030",
   "donostia renuncia a ser sede del mundial 2030 y bilbao mantiene su candidatura",
@@ -584,6 +589,7 @@
   "la federación española impulsa al nou mestalla como sede del mundial 2030",
   "la fifa confirma el reparto de plazas para el mundial 2030 de 48 equipos",
   "la fifa confirma que el mundial 2030 será con 48 selecciones cómo afectará a los partidos de la nueva romareda",
+  "la fifa desata la polémica con una decisión sin precedentes para el mundial de 2030",
   "la fifa evalúa el nou mestalla y balaídos como posibles sedes del mundial 2030",
   "la fifa examina el bernabéu para la final del mundial 2030 frente al camp nou y casablanca",
   "la fifa examina el nou mestalla como instalación clave en la candidatura de valencia para el mundial 2030",
@@ -812,5 +818,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 38
+ "comprobaciones_mes": 39
 }
