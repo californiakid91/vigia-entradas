@@ -1,5 +1,5 @@
 {
- "fallos": 52,
+ "fallos": 53,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -257,6 +257,7 @@
   "pedri-sobre-adidas-adipure-las-botas-de-futbol-de-cuero-para-el-control-el-primer-toque-y",
   "pleno-de-los-equipos-de-segunda-division",
   "poio-se-prepara-para-acoger-la-supercopa-de-espana-femenina",
+  "previa-derbi-de-ciudades-autonomas-por-la-permanencia",
   "previa-duelo-en-lo-mas-alto-de-la-liga-prime-futsal",
   "previa-el-torneo-apertura-recupera-tiempo",
   "previa-jornada-con-derbi-madrileno-y-mucha-emocion",
@@ -265,6 +266,7 @@
   "previa-la-lucha-por-los-puestos-de-playoffs-protagonizara-el-fin-de-semana",
   "previa-la-primera-fs-iberdrola-afronta-una-undecima-jornada-repleta-de-duelos-decisivos",
   "previa-partido-inedito-ilusion-intacta",
+  "previa-primera-oportunidad-de-aliron",
   "proximidad-y-emocion-la-espera-de-los-campeones",
   "punto-para-una-batalla-por-las-semifinales",
   "queremos-abrir-la-puerta-de-la-gloria",
@@ -327,7 +329,7 @@
   "ventajas-importantes-y-maxima-igualdad-en-la-zona-alta-de-segunda-federacion",
   "victoria-golazo-limpio-del-castro-bloques-cando"
  ],
- "ultima": "2026-12-18T01:19:51.671776+00:00",
+ "ultima": "2026-12-18T06:47:49.170101+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -553,6 +555,7 @@
   "juventud unida confirmó el horario y el precio de las entradas para la final por el ascenso al federal a",
   "kokoroko debuta en chile en el club chocolate fecha y entradas",
   "kozo tashima la final del mundial 2030 debe decidirse con transparencia",
+  "kozo tashima oficializa su candidatura para desafiar a gianni infantino por la presidencia de la fifa",
   "la banda de rock ultraligera actuará en el movistar arena de madrid en septiembre de 2027 dentro de su nueva gira",
   "la baza secreta de laporta para la final del mundial 2030 cómo el spotify camp nou podría superar al bernabéu y generar 100 millones extra  madridbarcelona",
   "la bombonera semivacía en argentinauruguay apenas 24000 entradas vendidas y populares a 95000",
@@ -653,6 +656,7 @@
   "marruecos ve más cerca la final del mundial 2030 se crece tras la visita de fifa y se regocija del baile de sedes en españa",
   "marruecos ya se ve con la final del mundial 2030 y saca pecho a costa del caos de sedes en españa",
   "mauro silva sobre mundial femenino 2027 en brasil es la oportunidad de una reparación histórica a las injusticias con las mujeres",
+  "mayos rescata el del honor ante charros",
   "menos público entradas más caras la estrategia del bara para disparar sus ingresos en el camp nou",
   "merz admite el error de no facilitar la entrada de ucrania en la otan en 2008",
   "mestalla pondrá colofón a más de un siglo con un españafrancia",
@@ -686,6 +690,7 @@
   "netflix lidera la batalla por los derechos del mundial 2030 para estados unidos  señal news",
   "netflix obtiene los derechos de transmisión en estados unidos de los mundiales 2030 y 2034 confirma la fifa",
   "netflix presentó la oferta más alta para quedarse con los derechos del mundial 2030 en eeuu",
+  "netflix retransmitirá los mundiales de 2030 y 2034 en ee uu",
   "netflix sacude el negocio del fútbol millonaria apuesta para transmitir los mundiales 2030 y 2034",
   "no lo dejes pasar así puedes comprar boletos para la copa del mundo femenil 2027",
   "nou mestalla avance de las obras y mundial 2030",
@@ -745,6 +750,7 @@
   "se agotaron las entradas de la final del torneo clausura en la plata y hay polémica",
   "se asocia utep con meta",
   "se confirmaron las sedes de los amistosos que jugará la selección argentina ante uruguay y costa rica",
+  "se ponen a la venta las entradas para la final del torneo clausura entre river y rosario central precios y cómo comprar",
   "será gratis el bus y el tranvía si el mundial 2030 es en zaragoza la clave está en las entradas",
   "sorteo 1 entrada doble casademont liga endesa masculaina real madrid 2012",
   "sorteo 1 entrada doble euroleague women 1612",
@@ -774,6 +780,7 @@
   "un millar de agentes lleva a cabo una operación contra el tráfico de drogas con epicentro en barcelona",
   "un triunfo histórico para conmebol la fifa le aprobó hasta 8 plazas para el mundial 2030",
   "una nueva era anticipan cambio histórico para eliminatorias sudamericanas rumbo al mundial 2030",
+  "vender 29 millones de entradas para asegurar us 600 millones de ganancias la estrategia de sudamérica para convencer a world rugby de organizar el mundial 2035",
   "vuelan las primeras entradas para el mundial femenino de 2027 en brasil",
   "vueling lanza una nueva ruta entre barcelona y una de las puertas de entrada al desierto marroquí",
   "vuelves a casa en topo tras el encendido de navidad de donostia esta es la entrada que debes utilizar",
@@ -788,5 +795,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 36
+ "comprobaciones_mes": 37
 }
