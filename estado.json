@@ -1,5 +1,5 @@
 {
- "fallos": 56,
+ "fallos": 57,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -113,6 +113,7 @@
   "el-illes-balears-palma-futsal-casi-echa-el-cierre-al-apertura",
   "el-illes-balears-palma-futsal-hace-historia-con-11-victorias-consecutivas",
   "el-illes-balears-palma-futsal-sigue-buscando-un-torneo-apertura-perfecto",
+  "el-inter-jp-financial-se-apunta-la-copa-de-espana-de-sm-el-rey",
   "el-levante-ud-refuerza-su-liderato",
   "el-lunes-4-de-enero-sorteo-de-la-cuarta-eliminatoria-de-la-copa-de-espana-de-sm-el-rey",
   "el-mes-de-diciembre-decidira-el-torneo-apertura",
@@ -129,6 +130,7 @@
   "elfutboldeprimera-programa-16-temporada-5",
   "eloi-gomez-se-luce-en-una-noche-decisiva",
   "elpozo-ciudad-de-murcia-mete-al-barca-atletic-en-la-zona-de-descenso",
+  "empates-de-esperanza",
   "en-directo-undecima-fecha-de-la-primera-fs-iberdrola",
   "en-vivo-jornada-de-duelos-directos",
   "en-vivo-la-jornada-10-de-la-primera-fs-iberdrola-al-detalle",
@@ -295,6 +297,7 @@
   "rafael-louzan-protagonista-del-coloquio-con-los-alumnos-de-relaciones-internacionales-en",
   "rafael-louzan-visita-la-sede-de-joma-en-toledo",
   "redoble-y-climax-para-orquestar-los-octavos-de-final",
+  "resumenes-decimotercer-capitulo-del-torneo-apertura",
   "resumenes-el-illes-balears-palma-futsal-mas-lider",
   "resumenes-jornada-de-duelos-directos-y-goles",
   "resumenes-la-decima-fecha-del-torneo-clausura-en-juego",
@@ -345,7 +348,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-18T22:11:56.601218+00:00",
+ "ultima": "2026-12-19T01:18:07.180375+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -707,6 +710,7 @@
   "mundial 2030 sudamérica tendría ocho cupos con tres plazas directas y dos repechajes",
   "mundial 2030 uruguay ya tiene su lugar y fifa confirmó los cupos de las eliminatorias",
   "mundial femenil 2027 cuánto cuestan los boletos para la copa del mundo femenil y en dónde comprarlos",
+  "mundial femenil 2027 supera el millón de boletos vendidos en sus primeras fases",
   "mundial femenino de brasil 2027 rompe récord de venta de entradas",
   "más de mil agentes participan en un macrodispositivo antidroga en barcelona y madrid",
   "más órdenes y un ticket medio más alto en los talleres en red",
@@ -825,5 +829,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 40
+ "comprobaciones_mes": 41
 }
