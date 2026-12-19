@@ -1,5 +1,5 @@
 {
- "fallos": 60,
+ "fallos": 61,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -27,6 +27,7 @@
   "ce-europa-y-antequera-cf-incendian-los-dieciseisavos-de-final-de-la-copa-del-rey",
   "cecilia-marcos-firma-un-debut-sonado-con-la-seleccion",
   "christian-imga-regresa-catar-para-estar-en-la-final-del-mundial",
+  "cierre-de-ano-por-todo-lo-alto-en-segunda-federacion-futfem",
   "clone-espana-sella-su-pase-cuartos-1-0",
   "consulta-el-orden-de-juego-de-la-jornada-12-en-primera-federacion-iberdrola",
   "convocatoria-de-jesus-velasco-para-el-partido-en-macedonia-del-norte",
@@ -356,7 +357,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-19T17:17:52.202755+00:00",
+ "ultima": "2026-12-19T20:20:55.789561+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -721,6 +722,7 @@
   "mundial 2030 españa quiere añadir dos nuevas ciudades a la lista de candidatas  le360",
   "mundial 2030 fifa conoce en marruecos el resultado de las elecciones españolas",
   "mundial 2030 la fifa confirma el formato y las plazas",
+  "mundial 2030 sudamérica podría tener hasta ocho selecciones y la fifa amplió los cupos para la conmebol",
   "mundial 2030 sudamérica tendría ocho cupos con tres plazas directas y dos repechajes",
   "mundial 2030 uruguay ya tiene su lugar y fifa confirmó los cupos de las eliminatorias",
   "mundial femenil 2027 cuánto cuestan los boletos para la copa del mundo femenil y en dónde comprarlos",
@@ -731,6 +733,7 @@
   "mérida registra más de 27 mil atenciones por violencia de género durante 2026",
   "naranjeros se escapa de la barrida en cajeme",
   "nations league el españafrancia de cuartos de final se jugará en mestalla",
+  "navidad en la ud las palmas 11000 entradas para el derbi mudanza a san fernando y un ramírez pletórico",
   "naybet manjarín guardado y xisco se suman al partido de leyendas del dépor contra el real madrid",
   "netflix adquiere los derechos de emisión en estados unidos de los mundiales de fútbol de 2030 y 2034",
   "netflix adquiere los derechos de transmisión en estados unidos de los mundiales 2030 y 2034",
@@ -824,6 +827,8 @@
   "thrice vuelve a chile cuándo toca en el teatro cariola y qué se sabe de las entradas",
   "time elige la foto de la falta de enzo fernández a cubarsí entre las 100 mejores del año",
   "todo está listo comienza el mundial sub 17 y qatar se prepara para la fiesta del fútbol",
+  "torneo clausura 2026 cuántas entradas recibirían river y central y el posible filtro en núñez",
+  "ud las palmas pagará entre 15 y 20 millones por su estadio modular en maspalomas",
   "ufc 336 este viernes comienza la venta de entradas para la pelea de michael morales por el título",
   "un belén a tamaño real y una verbena de nochevieja en la plaza mayor protagonizan la navidad en alzira  levanteemv",
   "un confidente declara que un jefe de policía de tetuán le avisó tres semanas antes de la entrada masiva a ceuta",
@@ -845,5 +850,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 44
+ "comprobaciones_mes": 45
 }
