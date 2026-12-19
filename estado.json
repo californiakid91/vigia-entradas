@@ -1,5 +1,5 @@
 {
- "fallos": 59,
+ "fallos": 60,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -118,6 +118,8 @@
   "el-illes-balears-palma-futsal-hace-historia-con-11-victorias-consecutivas",
   "el-illes-balears-palma-futsal-sigue-buscando-un-torneo-apertura-perfecto",
   "el-inter-jp-financial-se-apunta-la-copa-de-espana-de-sm-el-rey",
+  "el-lbtl-futsal-alcantarilla-finaliza-el-ano-por-todo-lo-alto",
+  "el-levante-ud-coge-distancia-para-cerrar-el-ano",
   "el-levante-ud-refuerza-su-liderato",
   "el-lunes-4-de-enero-sorteo-de-la-cuarta-eliminatoria-de-la-copa-de-espana-de-sm-el-rey",
   "el-mes-de-diciembre-decidira-el-torneo-apertura",
@@ -183,6 +185,7 @@
   "horarios-y-televisiones-de-la-jornada-18-de-primera-federacion-temporada-202627",
   "huesca-sede-de-la-final-de-la-supercopa-de-espana-femenina-2027",
   "illes-balears-palma-futsal-primer-clasificado-para-la-copa-de-espana-de-sm-el-rey-2027",
+  "inter-jp-financial-segundo-clasificado-para-la-copa-de-espana-2027",
   "irlanda-siguiente-escala-en-el-camino-hacia-la-gloria",
   "j11-partido-aecs-l-hospitalet-ae-penya-esplugues",
   "j11-partido-rayo-majadahonda-fsf-almagro-fsf",
@@ -353,7 +356,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-19T12:40:28.011632+00:00",
+ "ultima": "2026-12-19T17:17:52.202755+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -409,6 +412,7 @@
   "carlos espí el regreso de un goleador valenciano a su tierra  levanteemv",
   "cartaginés pone condiciones para la preventa de entradas a la final",
   "cartaginés suspende venta de entradas para la final tras apelación de sporting",
+  "casi todos al mundial 2030 conmebol tendrá 6 plazas directas y 2 repechajes intercontinentales",
   "cañizares sobre la entrada de owono las rodillas se usan como protección y para evitar los choques",
   "ceuta pone a la venta entradas para el concurso de coros de navidad este miércoles",
   "cheste acogerá el estreno de las nuevas motogp de 2027  levanteemv",
@@ -564,6 +568,7 @@
   "fifa frena mundial 2030 de 64 equipos",
   "fifa hasta 25 millones de dólares para la federación de bosnia",
   "fifa multiplicó por cinco la recaudación por entradas del mundial 2026 us5100 millones y un negocio récord de us15000 millones",
+  "fifa oficializó a argentina en el mundial 2030 y cambia la planificación de scaloni",
   "fifa y netflix confirman acuerdo para transmitir en eu las copas del mundo de 2030 y 2034",
   "fifa ya está en españa para examinar las sedes del mundial 2030",
   "formalizado el contrato para la reforma integral del estadio de gran canaria de cara al mundial 2030",
@@ -840,5 +845,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 43
+ "comprobaciones_mes": 44
 }
