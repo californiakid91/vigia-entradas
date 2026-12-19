@@ -1,5 +1,5 @@
 {
- "fallos": 61,
+ "fallos": 62,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -17,6 +17,7 @@
   "audios-de-las-revisiones-var-de-la-15a-jornada-en-primera-division-de-la-temporada-202627",
   "audios-de-las-revisiones-var-de-la-16a-jornada-en-primera-division-de-la-temporada-202627",
   "audios-de-las-revisiones-var-de-la-16a-jornada-en-segunda-division-de-la-temporada-202627",
+  "audios-de-las-revisiones-var-de-la-17a-jornada-en-primera-division-de-la-temporada-202627",
   "audios-de-las-revisiones-var-de-la-17a-jornada-en-segunda-division-de-la-temporada-202627",
   "audios-de-las-revisiones-var-de-la-18a-jornada-en-segunda-division-de-la-temporada-202627",
   "australia-argentina-y-malaui-rivales-de-espana-en-el-mundial",
@@ -41,6 +42,7 @@
   "cronicas-ajustados-marcadores-en-el-arranque-de-la-jornada",
   "cronicas-el-melilla-cd-torreblanca-aun-mas-lider",
   "cronicas-jornada-de-sorpresas-en-la-primera-fs-iberdrola",
+  "cronicas-se-comprime-la-parte-alta-de-la-tabla-clasificatoria",
   "cuarta-edicion-del-torneo-ciudad-del-futbol",
   "cuestion-de-dinamicas",
   "daniel-lidera-la-carrera-por-el-gol-en-el-torneo-apertura",
@@ -133,6 +135,7 @@
   "el-sur-seeds-el-ejido-sorprende-propios-y-extranos",
   "el-trofeo-de-los-campeones-se-exhibe-en-la-tierra-de-quien-nos-regalo-nuestra-segunda",
   "el-zambu-cfs-pinatar-cerramientos-abatibles-saca-tajada-de-la-duodecima-jornada",
+  "el-zambu-cfs-pinatar-cerramientos-abatibles-se-distancia-aun-mas",
   "elfutboldeprimera-programa-15-temporada-5",
   "elfutboldeprimera-programa-16-temporada-5",
   "eloi-gomez-se-luce-en-una-noche-decisiva",
@@ -274,6 +277,7 @@
   "mon-barreiro-da-la-lista-de-la-sub-17-para-los-entrenamientos-de-diciembre",
   "mundial-sub-17-espana-uzbekistan",
   "murcia-recibe-la-exposicion-reyes-del-mundo",
+  "nadie-pudo-con-el-illes-balears-palma-futsal",
   "navidades-adelantadas-con-los-dieciseisavos-de-copa",
   "nuevo-dia-de-trabajo-en-las-rozas",
   "o-parrulo-ferrol-revelacion-del-torneo-apertura",
@@ -357,7 +361,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-19T20:20:55.789561+00:00",
+ "ultima": "2026-12-19T23:12:54.880601+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -850,5 +854,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 45
+ "comprobaciones_mes": 46
 }
