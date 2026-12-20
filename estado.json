@@ -1,5 +1,5 @@
 {
- "fallos": 63,
+ "fallos": 64,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -321,6 +321,7 @@
   "rosco-adn-futsal-mataro",
   "sabado-de-derbis-en-segunda-division-femenina",
   "se-acerca-la-locura",
+  "se-comprime-la-parte-alta-de-la-tabla-clasificatoria",
   "segunda-federacion-mantiene-su-rumbo",
   "selecciones-autonomicas",
   "selecciones-de-futbol-playa",
@@ -361,7 +362,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-20T01:56:48.257002+00:00",
+ "ultima": "2026-12-20T07:39:30.775758+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -591,6 +592,7 @@
   "hijos de la ruina reúne a natos y waor y recycled j las entradas ya están a la venta",
   "hinchas de cobreloa agotan 6 mil entradas en 25 minutos para la gran final de primera b ante san luis",
   "hinchas de river denuncian a un amigo de thiago almada por reventa de entradas",
+  "histórico sudamérica podría contar con hasta ocho selecciones en la copa mundial de la fifa 2030",
   "impunidad fiscal sin inversión de fifa y control del calendario por qué ya 3 ciudades de españa renuncia",
   "inició la venta para la final del torneo clausura en el estadio único cuánto cuestan las entradas",
   "inseguridad en los pueblos  levanteemv",
@@ -686,6 +688,7 @@
   "louzán exige que final del mundial 2030 se juegue en españa",
   "louzán la final del mundial 2030 sólo puede ser en españa y va a ser en españa",
   "louzán la final del mundial 2030 sólo puede ser en madrid o barcelona",
+  "louzán no albergar la final del mundial 2030 sería injusto e inaceptable",
   "louzán no duda la final del mundial 2030 solo puede ser en madrid o barcelona",
   "louzán reclama a fifa que la final del mundial 2030 se juegue en españa",
   "louzán rfef sueña con una final del mundial 2030 en el spotify camp nou",
@@ -727,6 +730,7 @@
   "mundial 2030 españa quiere añadir dos nuevas ciudades a la lista de candidatas  le360",
   "mundial 2030 fifa conoce en marruecos el resultado de las elecciones españolas",
   "mundial 2030 la fifa confirma el formato y las plazas",
+  "mundial 2030 oficializaron a argentina uruguay y paraguay y 8 de 10 sudamericanos tendrían chances",
   "mundial 2030 sudamérica podría tener hasta ocho selecciones y la fifa amplió los cupos para la conmebol",
   "mundial 2030 sudamérica tendría ocho cupos con tres plazas directas y dos repechajes",
   "mundial 2030 uruguay ya tiene su lugar y fifa confirmó los cupos de las eliminatorias",
@@ -856,5 +860,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 47
+ "comprobaciones_mes": 48
 }
