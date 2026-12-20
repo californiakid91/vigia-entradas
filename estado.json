@@ -1,5 +1,5 @@
 {
- "fallos": 64,
+ "fallos": 65,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -67,6 +67,8 @@
   "designaciones-estos-son-los-arbitros-para-el-partido-aplazado-del-miercoles-9-de-diciembre",
   "designaciones-estos-son-los-arbitros-para-el-partido-del-lunes-14-de-diciembre-en-primera",
   "designaciones-estos-son-los-arbitros-para-el-partido-del-lunes-14-de-diciembre-en-segunda",
+  "designaciones-estos-son-los-arbitros-para-el-partido-del-lunes-21-de-diciembre-en-primera",
+  "designaciones-estos-son-los-arbitros-para-el-partido-del-lunes-21-de-diciembre-en-segunda",
   "designaciones-estos-son-los-arbitros-para-el-partido-del-lunes-30-de-noviembre-en-primera",
   "designaciones-estos-son-los-arbitros-para-el-partido-del-lunes-30-de-noviembre-en-segunda",
   "designaciones-estos-son-los-arbitros-para-el-partido-del-lunes-7-de-diciembre-en-primera",
@@ -121,6 +123,7 @@
   "el-illes-balears-palma-futsal-hace-historia-con-11-victorias-consecutivas",
   "el-illes-balears-palma-futsal-sigue-buscando-un-torneo-apertura-perfecto",
   "el-inter-jp-financial-se-apunta-la-copa-de-espana-de-sm-el-rey",
+  "el-jaen-paraiso-interior-sella-su-billete-para-la-copa-de-espana-de-zaragoza",
   "el-lbtl-futsal-alcantarilla-finaliza-el-ano-por-todo-lo-alto",
   "el-levante-ud-coge-distancia-para-cerrar-el-ano",
   "el-levante-ud-refuerza-su-liderato",
@@ -199,6 +202,7 @@
   "j13-partido-cd-leganes-fs-mrb-fs-mostoles",
   "j13-partido-futsal-mataro-fs-sabadell",
   "j13-partido-grupo-forma-t-vilalba-fs-bembrive",
+  "j14-partido-melilla-cd-torreblanca-atletico-navalcarnero",
   "j14-partido-union-africa-ceuti-melistar-fs",
   "jesus-velasco-esta-temporada-nos-ha-salido-muy-bien",
   "jesus-velasco-mejor-entrenador-del-mundo-2026",
@@ -350,6 +354,7 @@
   "un-paso-del-torneo-apertura",
   "un-real-zaragoza-de-record",
   "un-unico-sorteo-marcara-el-camino-hacia-la-final-de-la-copa-del-rey-juvenil",
+  "una-despedida-de-ano-con-la-emocion-al-rojo-vivo",
   "una-estrella-para-el-recuerdo",
   "una-historia-base-de-goles",
   "una-racha-para-la-ilusion",
@@ -362,7 +367,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-20T07:39:30.775758+00:00",
+ "ultima": "2026-12-20T13:47:01.642543+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -655,6 +660,7 @@
   "la rfef confirma la sede para el españafrancia de los cuartos de la nations league",
   "la rfef confirma que el españa  francia se jugará en mestalla para su adiós",
   "la rfef confirma que españa jugará en mestalla contra francia",
+  "la rfef se reúne de urgencia por el mundial 2030 entre los avisos del pp si nos quitan la final españa no debería organizarlo",
   "la selección española se despedirá de mestalla a lo grande fecha del partido entradas y posible rival de la roja",
   "la selección española se despedirá de mestalla en su partido de la nations league contra francia",
   "la selección se despedirá de mestalla",
@@ -695,6 +701,7 @@
   "louzán sitúa la final del mundial 2030 en madrid o en barcelona",
   "louzán y la final del mundial 2030 en camp nou hay posibilidades",
   "luis de la fuente quiero que la final del mundial 2030 se juegue en españa",
+  "luis de la fuente sobre la final del mundial 2030 debe jugarse en españa sería maravilloso para todos nosotros",
   "luis miguel agota el estadio nacional en menos de cuatro horas habrá un segundo concierto en chile",
   "luis miguel en chile qué entradas cuestan menos de 100 mil y cuándo puedes comprarlas",
   "luis miguel en chile se agotó la preventa y ya comenzó la venta general de entradas",
@@ -860,5 +867,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 48
+ "comprobaciones_mes": 49
 }
