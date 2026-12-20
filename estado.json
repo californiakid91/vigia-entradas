@@ -1,5 +1,5 @@
 {
- "fallos": 66,
+ "fallos": 67,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -229,6 +229,7 @@
   "la-hoja-de-ruta-de-espana-hacia-la-defensa-de-la-corona-mundial-0",
   "la-jornada-13-deja-movimientos-en-la-clasificacion-de-los-cinco-grupos-de-segunda",
   "la-medalla-del-bronce-del-mundial-femenino-cumple-un-ano",
+  "la-nucia-asalta-el-liderato-y-el-recreativo-de-huelva-cierra-el-ano-en-lo-mas-alto",
   "la-penultima-del-ano",
   "la-primera-federacion-tendra-presencia-en-los-dieciseisavos-de-copa",
   "la-real-federacion-de-castilla-y-leon-de-futbol-celebra-el-v-dia-del-entrenador",
@@ -368,9 +369,9 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-20T17:58:11.275310+00:00",
+ "ultima": "2026-12-20T21:17:27.997624+00:00",
  "aviso_bloqueo_enviado": true,
- "fallos_google": 0,
+ "fallos_google": 1,
  "google_vistos": [
   "2 entradas dobles liga femenina baxi ferrol 1912",
   "2030 world cup hosting opens the door to record south american representation",
@@ -870,5 +871,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 50
+ "comprobaciones_mes": 51
 }
