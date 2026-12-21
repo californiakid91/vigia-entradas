@@ -1,5 +1,5 @@
 {
- "fallos": 67,
+ "fallos": 68,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -20,6 +20,7 @@
   "audios-de-las-revisiones-var-de-la-17a-jornada-en-primera-division-de-la-temporada-202627",
   "audios-de-las-revisiones-var-de-la-17a-jornada-en-segunda-division-de-la-temporada-202627",
   "audios-de-las-revisiones-var-de-la-18a-jornada-en-segunda-division-de-la-temporada-202627",
+  "audios-de-las-revisiones-var-de-la-19a-jornada-en-segunda-division-de-la-temporada-0",
   "australia-argentina-y-malaui-rivales-de-espana-en-el-mundial",
   "broche-goleador-de-la-sub-17-ante-el-juvenil-del-noia-portus-apostoli-8-1",
   "cambio-en-la-lista-de-jesus-velasco-para-el-partido-en-macedonia-del-norte",
@@ -369,9 +370,9 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-20T21:17:27.997624+00:00",
+ "ultima": "2026-12-21T00:29:47.149676+00:00",
  "aviso_bloqueo_enviado": true,
- "fallos_google": 1,
+ "fallos_google": 0,
  "google_vistos": [
   "2 entradas dobles liga femenina baxi ferrol 1912",
   "2030 world cup hosting opens the door to record south american representation",
@@ -580,6 +581,7 @@
   "fifa desembarca en tánger candidata a albergar una semifinal del mundial 2030",
   "fifa examina las sedes del mundial 2030 y españa teme perder estadios en el reparto final",
   "fifa examina los estadios de marruecos para el mundial 2030",
+  "fifa frena el plan de un mundial 2030 de 64 equipos serán 48 con cupos acordados",
   "fifa frena mundial 2030 de 64 equipos",
   "fifa hasta 25 millones de dólares para la federación de bosnia",
   "fifa multiplicó por cinco la recaudación por entradas del mundial 2026 us5100 millones y un negocio récord de us15000 millones",
@@ -871,5 +873,5 @@
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 51
+ "comprobaciones_mes": 52
 }
