@@ -1,5 +1,5 @@
 {
- "fallos": 73,
+ "fallos": 74,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -139,6 +139,8 @@
   "el-presidente-de-la-rfef-recibe-sm-el-rey-su-llegada-al-estadio-metropolitano",
   "el-proyecto-formacion-itinerante-entrenadores-rfef-aterriza-en-el-rc-deportivo-que-dirige",
   "el-rc-deportivo-y-el-sevilla-fc-caminan-hacia-los-cuartos-de-final",
+  "el-real-zaragoza-echa-el-cerrojo",
+  "el-sorteo-de-cuartos-de-final-de-la-copa-de-la-reina-iberdrola-se-celebrara-el-18-de-enero",
   "el-sur-seeds-el-ejido-da-la-campanada-en-murcia",
   "el-sur-seeds-el-ejido-sorprende-propios-y-extranos",
   "el-trofeo-de-los-campeones-se-exhibe-en-la-tierra-de-quien-nos-regalo-nuestra-segunda",
@@ -235,6 +237,7 @@
   "la-copa-ya-tiene-enfrentamientos-de-dieciseisavos",
   "la-emocion-los-goles-y-los-cambios-en-la-tabla-protagonizan-una-nueva-jornada",
   "la-exposicion-reyes-del-mundo-de-la-rfef-cierra-2026-llegando-tenerife",
+  "la-genialidad-de-fabinho",
   "la-hoja-de-ruta-de-espana-hacia-la-defensa-de-la-corona-mundial-0",
   "la-jornada-13-deja-movimientos-en-la-clasificacion-de-los-cinco-grupos-de-segunda",
   "la-medalla-del-bronce-del-mundial-femenino-cumple-un-ano",
@@ -268,6 +271,7 @@
   "la-sub-19-debuta-en-el-torneo-futsal-love-serbia-ante-paises-bajos",
   "la-ultima-del-ano",
   "la-ultima-y-nos-vamos",
+  "la-venta-las-entradas-para-la-copa-de-espana",
   "laia-codina-quiero-ser-mejor-futbolista-cada-dia",
   "laliga-en-colaboracion-con-el-comite-de-entrenadores-de-la-rfef-celebra-una-nueva-jornada",
   "las-dos-ultimas-jornadas-del-torneo-apertura-tendran-horario-unificado",
@@ -354,9 +358,11 @@
   "tiempo-de-revision-temporada-202627-programa-12-01122026",
   "tiempo-de-revision-temporada-202627-programa-13-08122026",
   "tiempo-de-revision-temporada-202627-programa-14-15122026",
+  "tiempo-de-revision-temporada-202627-programa-15-22122026",
   "tiempo-juntos-el-regalo-que-la-seleccion-quiere-hacernos-por-navidad",
   "todo-listo-para-la-primera-eliminatoria",
   "trazado-el-camino-hacia-la-final-de-la-copa-del-rey-juvenil",
+  "tres-paradas-de-gran-nivel-en-la-13a-jornada-del-apertura",
   "tres-premios-individuales-reconocen-el-gran-mundial-de-espana",
   "triunfos-sobre-la-bocina",
   "ultima-parada-de-2026",
@@ -384,7 +390,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-22T10:39:20.910194+00:00",
+ "ultima": "2026-12-22T17:41:23.276881+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -596,6 +602,7 @@
   "fifa aprueba cupo de repechaje para sudamérica así cambia el camino de chile al mundial 2030",
   "fifa aprueba histórico número de plazas a conmebol para el mundial 2030",
   "fifa confirma el panorama de méxico rumbo al mundial 2030 cuántos boletos tendrá concacaf",
+  "fifa descarta mundial de 64 equipos así se repartirán los boletos para 2030",
   "fifa desembarca en tánger candidata a albergar una semifinal del mundial 2030",
   "fifa examina las sedes del mundial 2030 y españa teme perder estadios en el reparto final",
   "fifa examina los estadios de marruecos para el mundial 2030",
@@ -642,6 +649,7 @@
   "la clave no es ahorrar tiempo sino anticiparse a lo que el cliente necesita  levanteemv",
   "la copa del mundo llega a valncia mientras la rfef mantiene la incógnita del partido en mestalla  levanteemv",
   "la copa del mundo ya está en toledo",
+  "la diputación de pontevedra propone que buena parte del mundial 2030 se financie con el alquiler de balaídos",
   "la entrada más barata para la final sale 120 mil pesos y los hinchas estallaron",
   "la federación española impulsa al nou mestalla como sede del mundial 2030",
   "la federación peruana de fútbol firmó con ticketmaster un acuerdo de cinco años para digitalizar la venta de entradas",
@@ -761,6 +769,7 @@
   "mundial 2030 conmebol confirma distribución de cupos y sudamérica podría tener ocho selecciones",
   "mundial 2030 crónica de la maratoniana jornada de la fifa en casablanca  le360",
   "mundial 2030 de la romareda al bernabéu y reunión clave con la rfef",
+  "mundial 2030 en zaragoza el plan de transporte espera a la designación y la oposición pide conocer el coste",
   "mundial 2030 españa pierde otra de sus sedes previstas",
   "mundial 2030 españa quiere añadir dos nuevas ciudades a la lista de candidatas  le360",
   "mundial 2030 fifa conoce en marruecos el resultado de las elecciones españolas",
@@ -807,6 +816,7 @@
   "portugal destaca el potencial económico de marruecos y su papel como puerta de entrada a áfrica",
   "precios y puntos de venta de entradas para el amistoso perú vs panamá en cusco 2026",
   "preventa 31 minutos en el claro arena a qué hora empieza y dónde comprar entradas",
+  "puede ir público al sorteo de la lotería de navidad 2026 y cómo acudir",
   "puente del centenario se40 tren al aeropuerto o el mundial 2030 los retos del nuevo gobierno de feijóo en sevilla",
   "racing y boca definen el trofeo de campeonas cuándo se juega cómo ver y dónde comprar las entradas",
   "rafa nadal lo único que quiero es ser un buen padre  levanteemv",
@@ -873,6 +883,7 @@
   "tebas advierte de las consecuencias de que siga infantino al mando  flashscorees",
   "the lima major 2023 cuánto cuestan las entradas y dónde comprarlas",
   "thrice vuelve a chile cuándo toca en el teatro cariola y qué se sabe de las entradas",
+  "ticketmaster perú será la ticketera oficial de la federación peruana de fútbol hasta 2030",
   "ticketmaster será la ticketera oficial de la federación peruana de fútbol hasta 2030",
   "time elige la foto de la falta de enzo fernández a cubarsí entre las 100 mejores del año",
   "todo está listo comienza el mundial sub 17 y qatar se prepara para la fiesta del fútbol",
@@ -902,5 +913,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 57
+ "comprobaciones_mes": 58
 }
