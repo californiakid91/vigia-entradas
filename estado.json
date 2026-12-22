@@ -1,5 +1,5 @@
 {
- "fallos": 74,
+ "fallos": 75,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -110,6 +110,7 @@
   "el-2026-echa-el-cierre",
   "el-arbitraje-espanol-al-frente-de-la-elite-europea",
   "el-area-de-entrenadores-de-la-rfef-homenajea-luis-de-la-fuente-y-al-resto-de",
+  "el-barca-apuntala-la-segunda-posicion",
   "el-barca-confirma-su-presencia-en-la-copa-de-espana-de-zaragoza",
   "el-barca-mantiene-vivo-el-torneo-apertura",
   "el-barca-y-elpozo-murcia-costa-calida-avanzan-cuartos-de-final-de-la-champions",
@@ -390,7 +391,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-22T17:41:23.276881+00:00",
+ "ultima": "2026-12-22T22:28:53.693253+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -457,6 +458,7 @@
   "club cipolletti recibe a juventud antoniana cuánto cuestan las entradas para la revancha en la visera",
   "club león recibe fuerte sanción de la fifa",
   "comienza la operación de entrada y amarre del buque med emre en el puerto de cartagena",
+  "comienza la reforma del estadio de gran canaria para el mundial 2030 con la colocación de la primera piedra",
   "comienza la segunda fase de venta de entradas para el real zaragozabara así se pueden conseguir",
   "confirmación oficial mestalla acogerá el partido de españa en la nations league",
   "confirman el horario para la final en el estadio único entre river y rosario central por el torneo clausura",
@@ -613,6 +615,7 @@
   "fifa oficializó a argentina en el mundial 2030 y cambia la planificación de scaloni",
   "fifa y netflix confirman acuerdo para transmitir en eu las copas del mundo de 2030 y 2034",
   "fifa ya está en españa para examinar las sedes del mundial 2030",
+  "final del clausura salen a la venta las entradas y la popular cuesta 120000",
   "formalizado el contrato para la reforma integral del estadio de gran canaria de cara al mundial 2030",
   "francisco egas confirma más de 14000 entradas vendidas y espera hasta 30000 hinchas en el atahualpa",
   "fuertes rachas de viento antes del brusco giro invernal con temperaturas de 1 c la aemet activa avisos en la comunitat valenciana  levanteemv",
@@ -913,5 +916,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 58
+ "comprobaciones_mes": 59
 }
