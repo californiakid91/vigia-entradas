@@ -1,5 +1,5 @@
 {
- "fallos": 72,
+ "fallos": 73,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -272,6 +272,7 @@
   "laliga-en-colaboracion-con-el-comite-de-entrenadores-de-la-rfef-celebra-una-nueva-jornada",
   "las-dos-ultimas-jornadas-del-torneo-apertura-tendran-horario-unificado",
   "las-entradas-para-la-copa-de-espana-de-sm-el-rey-2027-la-venta-el-22-de-diciembre",
+  "las-federaciones-territoriales-respaldan-la-consulta-de-reduccion-14-equipos-por-grupo-en",
   "las-mejores-paradas-de-la-jornada-11-en-la-liga-prime-futsal",
   "leon-nos-mueve-reune-casi-un-centenar-de-profesionales-en-torno-la-preparacion-fisica-en",
   "liderato-consistente-en-una-jornada-de-victorias-sobre-la-bocina",
@@ -383,7 +384,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-22T03:27:57.029251+00:00",
+ "ultima": "2026-12-22T10:39:20.910194+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -471,6 +472,7 @@
   "cuánto costará el mundial 2030 a zaragoza la ciudad sigue sin cifras sobre la financiación",
   "cuánto cuesta ir al mundial 2030 lo que eeuu enseña a los aficionados",
   "cádiz vende entradas del coac 2027 en la sede del ifef",
+  "cómo comprar entradas para la clasificación europea al mundial femenino 2027 fechas precios y más",
   "cómo españa dejó al descubierto el atraco de la fifa con el mundial 2030",
   "daniel passarella será juzgado por administración fraudulenta y reventa de entradas",
   "de la peor entrada de la temporada a la mejor en cuatro días",
@@ -508,6 +510,7 @@
   "el mundial 2030 dejará 440 millones en zaragoza las cifras del estudio de los economistas aragoneses",
   "el mundial 2030 dejaría un impacto económico de 440 millones de euros y más de 3000 empleos en zaragoza",
   "el mundial 2030 en el horizonte españa coanfitriona del centenario",
+  "el mundial 2030 tendrá un máximo de 16 sedes",
   "el mundial 2030 toma forma en cornellel prat cinco partidos 39800 espectadores y 300 plazas más de parking",
   "el mundial 2030 y el spotify camp nou la ventaja de la capacidad los espacios vip y la ciudad",
   "el mundial de brasil 2027 rompió un récord histórico fifa vendió más de 500 mil entradas en 24 horas",
@@ -688,6 +691,7 @@
   "la selección se despedirá de mestalla",
   "largas filas y denuncias de desorganización en venta de entradas para shakira en venezuela",
   "las cinco ventajas del spotify camp nou para ser la sede de la final del mundial 2030 mejor que el bernabéu",
+  "las dudas de madrid con el mundial 2030",
   "las eliminatorias rumbo al mundial 2030 tendrían un campeón el formato inédito que analiza conmebol",
   "las entradas de jennifer lópez salen a la venta este miércoles y se pueden comprar una hora antes en la avenida de la constitución",
   "las entradas de riazor para el real madrid se agotan en cinco horas",
@@ -874,6 +878,7 @@
   "todo está listo comienza el mundial sub 17 y qatar se prepara para la fiesta del fútbol",
   "torneo clausura 2026 cuántas entradas recibirían river y central y el posible filtro en núñez",
   "torneo clausura afa dio puso los precios y fechas de venta de entradas para la final en la plata",
+  "turismo marroquí roza los 40 millones de pernoctaciones con el mundial 2030 en el horizonte",
   "ud las palmas pagará entre 15 y 20 millones por su estadio modular en maspalomas",
   "ufc 336 este viernes comienza la venta de entradas para la pelea de michael morales por el título",
   "un belén a tamaño real y una verbena de nochevieja en la plaza mayor protagonizan la navidad en alzira  levanteemv",
@@ -897,5 +902,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 56
+ "comprobaciones_mes": 57
 }
