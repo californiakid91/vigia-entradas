@@ -1,5 +1,5 @@
 {
- "fallos": 75,
+ "fallos": 76,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -391,7 +391,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-22T22:28:53.693253+00:00",
+ "ultima": "2026-12-23T02:48:04.999567+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -836,6 +836,7 @@
   "rels b anuncia tres conciertos en españa por su flakk tour",
   "river hoy venta de entradas vs lanús cambio de planes en pilar y la cuenta pendiente de holan",
   "roberto gómez que la final del mundial se juegue en el bernabéu es una cuestión de estado",
+  "roberto martínez destaca la ambición de estados unidos de cara al mundial 2030",
   "roberto martínez dirigirá a estados unidos hasta 2030",
   "rodríguez piris y el mundial 2030 de pádel en españa por qué no soñar",
   "rosario central y river agotaron las entradas para la final y el partido se jugará a cancha llena",
@@ -916,5 +917,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 59
+ "comprobaciones_mes": 60
 }
