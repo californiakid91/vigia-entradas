@@ -1,5 +1,5 @@
 {
- "fallos": 77,
+ "fallos": 78,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -138,6 +138,7 @@
   "el-mes-de-diciembre-decidira-el-torneo-apertura",
   "el-pie-salvador-de-jackson-lidera-el-ranking-de-paradas",
   "el-posado-mas-especial",
+  "el-premio-de-no-rendirse",
   "el-presidente-de-la-rfef-recibe-sm-el-rey-su-llegada-al-estadio-metropolitano",
   "el-proyecto-formacion-itinerante-entrenadores-rfef-aterriza-en-el-rc-deportivo-que-dirige",
   "el-rc-deportivo-y-el-sevilla-fc-caminan-hacia-los-cuartos-de-final",
@@ -329,6 +330,7 @@
   "quinteto-ideal-de-la-jornada-13-en-la-primera-fs-iberdrola",
   "rafael-louzan-el-futbol-espanol-no-tiene-limites-si-trabaja-unido",
   "rafael-louzan-encabeza-los-actos-institucionales-con-motivo-del-espana-venezuela",
+  "rafael-louzan-felicita-la-navidad-en-nombre-del-futbol-espanol-hemos-unido-un-pais-entero",
   "rafael-louzan-lidera-el-grupo-de-trabajo-con-los-clubes-de-la-primera-iberdrola-de-futbol",
   "rafael-louzan-preside-en-leon-los-actos-institucionales-con-motivo-del-espana-chile",
   "rafael-louzan-preside-en-madrid-los-actos-institucionales-con-motivo-del-espana-inglaterra",
@@ -393,7 +395,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-23T09:13:18.913661+00:00",
+ "ultima": "2026-12-23T16:39:25.617289+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -498,6 +500,7 @@
   "donostia renuncia a ser sede del mundial 2030 y bilbao mantiene su candidatura",
   "dos partidos de sanción a braulio vázquez por el incidente en el túnel de vestuarios de mestalla ante el real madrid  levanteemv",
   "ecuador vs costa rica en el atahualpa precios y cómo comprar las entradas",
+  "el after es en casa con rawayana fechas y precios de entradas",
   "el alcalde nacionalista de san sebastián retira a anoeta del mundial 2030 por la fortaleza de decidir hemos dicho que no",
   "el athletic habilita la compra online de entradas adaptadas en san mamés",
   "el buque med emre llega a cartagena comienza la operación de entrada y amarre en el puerto",
@@ -634,6 +637,7 @@
   "hijos de la ruina reúne a natos y waor y recycled j las entradas ya están a la venta",
   "hinchas de cobreloa agotan 6 mil entradas en 25 minutos para la gran final de primera b ante san luis",
   "hinchas de river denuncian a un amigo de thiago almada por reventa de entradas",
+  "histórico conmebol tendría 8 selecciones en el mundial 2030 y confirmó a argentina",
   "histórico sudamérica podría contar con hasta ocho selecciones en la copa mundial de la fifa 2030",
   "impunidad fiscal sin inversión de fifa y control del calendario por qué ya 3 ciudades de españa renuncia",
   "inició la venta para la final del torneo clausura en el estadio único cuánto cuestan las entradas",
@@ -810,6 +814,7 @@
   "nou mestalla avance de las obras y mundial 2030",
   "nuevo formato de las eliminatorias 2030 conmebol alista revolucionario cambio al estilo liga de naciones",
   "oficial mestalla acogerá en marzo el partido de los campeones del mundo ante francia",
+  "oficial mundial con 48 equipos y ya hay 6 clasificadas",
   "oficial sudamérica podría tener hasta ocho selecciones en el mundial 2030",
   "operativo de seguridad en flow fest culmina con 11 detenidos por reventa de boletos",
   "orio estrena su primer plan de acogida y traslada la atención ciudadana a la entrada del ayuntamiento",
@@ -922,5 +927,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 61
+ "comprobaciones_mes": 62
 }
