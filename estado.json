@@ -1,5 +1,5 @@
 {
- "fallos": 76,
+ "fallos": 77,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -22,6 +22,7 @@
   "audios-de-las-revisiones-var-de-la-18a-jornada-en-segunda-division-de-la-temporada-202627",
   "audios-de-las-revisiones-var-de-la-19a-jornada-en-segunda-division-de-la-temporada-0",
   "australia-argentina-y-malaui-rivales-de-espana-en-el-mundial",
+  "barca-inter-jp-financial-un-clasico-con-la-segunda-plaza-en-juego",
   "broche-goleador-de-la-sub-17-ante-el-juvenil-del-noia-portus-apostoli-8-1",
   "cambio-en-la-lista-de-jesus-velasco-para-el-partido-en-macedonia-del-norte",
   "casi-todos-los-de-arriba-cumplen-en-segunda-division",
@@ -220,6 +221,7 @@
   "jordi-pesquer-un-talento-con-las-ideas-claras",
   "jornada-de-revolucion-de-los-modestos",
   "jornada-de-trabajo-con-los-presidentes-de-los-comites-de-futbol-sala-de-las-federaciones-0",
+  "jornada-unificada-con-mucho-por-decidir-0",
   "juanlu-alonso-el-entrenador-debe-tener-la-humildad-para-replantearse-siempre-si-lo-que",
   "juanpi-cobarro-y-uge-comparten-el-trono-goleador-de-segunda-division",
   "junior-el-heroe-de-una-noche-para-la-historia",
@@ -391,7 +393,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-23T02:48:04.999567+00:00",
+ "ultima": "2026-12-23T09:13:18.913661+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -457,6 +459,7 @@
   "chueca se mantiene en la carrera por el mundial 2030 en zaragoza y reitera que no hay nuevas exigencias de la fifa",
   "club cipolletti recibe a juventud antoniana cuánto cuestan las entradas para la revancha en la visera",
   "club león recibe fuerte sanción de la fifa",
+  "comenzará venta de entradas para el mundial de brasil el 1 de diciembre",
   "comienza la operación de entrada y amarre del buque med emre en el puerto de cartagena",
   "comienza la reforma del estadio de gran canaria para el mundial 2030 con la colocación de la primera piedra",
   "comienza la segunda fase de venta de entradas para el real zaragozabara así se pueden conseguir",
@@ -481,6 +484,7 @@
   "cuánto cuesta ir al mundial 2030 lo que eeuu enseña a los aficionados",
   "cádiz vende entradas del coac 2027 en la sede del ifef",
   "cómo comprar entradas para la clasificación europea al mundial femenino 2027 fechas precios y más",
+  "cómo conseguir entradas para el mundial de dardos de la pdc 202627 calendario completo con el gary anderson contra michael smith y el gian van veen contra henry coates precios en alexandra palace y más",
   "cómo españa dejó al descubierto el atraco de la fifa con el mundial 2030",
   "daniel passarella será juzgado por administración fraudulenta y reventa de entradas",
   "de la peor entrada de la temporada a la mejor en cuatro días",
@@ -801,6 +805,7 @@
   "netflix presentó la oferta más alta para quedarse con los derechos del mundial 2030 en eeuu",
   "netflix retransmitirá los mundiales de 2030 y 2034 en ee uu",
   "netflix sacude el negocio del fútbol millonaria apuesta para transmitir los mundiales 2030 y 2034",
+  "netflix se queda el mundial 2030 en estados unidos qué supone y qué no cambia en españa",
   "no lo dejes pasar así puedes comprar boletos para la copa del mundo femenil 2027",
   "nou mestalla avance de las obras y mundial 2030",
   "nuevo formato de las eliminatorias 2030 conmebol alista revolucionario cambio al estilo liga de naciones",
@@ -917,5 +922,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 60
+ "comprobaciones_mes": 61
 }
