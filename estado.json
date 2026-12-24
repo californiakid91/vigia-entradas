@@ -1,8 +1,9 @@
 {
- "fallos": 81,
+ "fallos": 82,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
+  "2026-un-ano-cargado-de-golazos",
   "a-90-minutos-de-la-gran-final",
   "ad-ceuta-y-gaitero-rodiles-se-reparten-los-puntos-en-el-cierre-de-la-jornada",
   "adidas-presenta-la-nueva-adipure-el-regreso-del-cuero-para-los-creadores-de-juego-mas",
@@ -353,6 +354,7 @@
   "segunda-federacion-mantiene-su-rumbo",
   "selecciones-autonomicas",
   "selecciones-de-futbol-playa",
+  "selecciones-masculinas",
   "sidi-omar-no-se-trata-solo-de-ganar-titulos-sino-de-dejar-un-camino-para-las-que-vienen",
   "sonia-bermudez-el-ambiente-ha-sidfo-espectacular",
   "sonia-bermudez-ojala-2027-venga-cargado-de-exitos",
@@ -396,7 +398,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-24T07:57:17.286743+00:00",
+ "ultima": "2026-12-24T15:28:36.795243+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -666,6 +668,7 @@
   "la entrada más barata para la final sale 120 mil pesos y los hinchas estallaron",
   "la federación española impulsa al nou mestalla como sede del mundial 2030",
   "la federación peruana de fútbol firmó con ticketmaster un acuerdo de cinco años para digitalizar la venta de entradas",
+  "la fifa asumirá parte de los costes logísticos del mundial 2030 en zaragoza pero no las obras",
   "la fifa confirma el reparto de plazas para el mundial 2030 de 48 equipos",
   "la fifa confirma que el mundial 2030 será con 48 selecciones cómo afectará a los partidos de la nueva romareda",
   "la fifa desata la polémica con una decisión sin precedentes para el mundial de 2030",
@@ -683,6 +686,7 @@
   "la fifa ya vendió un millón de entradas para el mundial femenino brasil 2027",
   "la final del mundial 2030 debe ser en españa sí o sí",
   "la final del mundial 2030 enciende la ira de españa no aceptaremos esta afrenta",
+  "la final del mundial 2030 la primera gran batalla deportiva de feijóo",
   "la final del mundial 2030 se convierte en cuestión de estado la gran batalla de barcelona madrid y casablanca",
   "la final del mundial 2030 solo puede ser en españa y va a ser en españa",
   "la guardia civil alerta rabat puede promover otra invasión de ceuta para forzar que la final del mundial sea en marruecos",
@@ -789,6 +793,7 @@
   "mundial 2030 fifa conoce en marruecos el resultado de las elecciones españolas",
   "mundial 2030 la fifa confirma el formato y las plazas",
   "mundial 2030 oficializaron a argentina uruguay y paraguay y 8 de 10 sudamericanos tendrían chances",
+  "mundial 2030 se mantiene con 48 selecciones pero tendrá varios cambios",
   "mundial 2030 sudamérica podría tener hasta ocho selecciones y la fifa amplió los cupos para la conmebol",
   "mundial 2030 sudamérica tendría ocho cupos con tres plazas directas y dos repechajes",
   "mundial 2030 uruguay ya tiene su lugar y fifa confirmó los cupos de las eliminatorias",
@@ -931,5 +936,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 65
+ "comprobaciones_mes": 66
 }
