@@ -1,5 +1,5 @@
 {
- "fallos": 82,
+ "fallos": 83,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -398,7 +398,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-24T15:28:36.795243+00:00",
+ "ultima": "2026-12-24T20:48:18.791635+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -426,6 +426,7 @@
   "alertan de una estafa con entradas falsas para ver el españafrancia en mestalla",
   "alex padilla y la dura competencia para cumplir su sueño de jugar el mundial 2030",
   "almeida no albergar la final del mundial 2030 sería insultar directamente a españa",
+  "andrés lillini reemplaza a duilio davino como director deportivo de la selección mexicana",
   "anoeta la rosaleda riazor por qué estos estadios han renunciado al mundial 2030",
   "anomalías detectadas por el pp en las elecciones de melilla tras ganar el psoe",
   "argentina se mide ante alemania en la plata",
@@ -936,5 +937,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 66
+ "comprobaciones_mes": 67
 }
