@@ -1,5 +1,5 @@
 {
- "fallos": 79,
+ "fallos": 80,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -396,7 +396,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-23T21:34:49.345827+00:00",
+ "ultima": "2026-12-24T01:50:15.158113+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -844,6 +844,7 @@
   "rafael louzán presidente de la rfef la final del mundial sólo puede ser en españa y va a ser en españa",
   "ramírez asegura que la ud las palmas ya ha despachado 15000 entradas para el derbi",
   "ramírez asegura que ya se han despachado 15000 entradas para el derbi",
+  "rawayana agotó todas las entradas de su gira en el monumental  notifalcon",
   "raza brava se exhibe hoy en el caupolicán horario entradas y cómo será la función",
   "recibimiento multitudinario al real madrid en valncia antes del partido de hoy en mestalla  levanteemv",
   "rels b anuncia tres conciertos en españa por su flakk tour",
@@ -930,5 +931,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 63
+ "comprobaciones_mes": 64
 }
