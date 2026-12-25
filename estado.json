@@ -1,5 +1,5 @@
 {
- "fallos": 83,
+ "fallos": 84,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -398,7 +398,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-24T20:48:18.791635+00:00",
+ "ultima": "2026-12-25T00:54:03.545768+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -420,6 +420,7 @@
   "ada colau deja de lado al real madrid al hablar de la final del mundial 2030 me encantaría que fuera en el camp nou",
   "aday mara ko por lesión en miami hace balance de su entrada en la nba la verdad que el primer mes no me puedo quejar",
   "adiós al vallado y las zonas de tierra el estadio de la cartuja de sevilla luce accesos renovados para el betis los conciertos y el mundial 2030",
+  "afa aumentó las entradas generales para 2027",
   "aguirre danos una alegría  levanteemv",
   "alejandro sanz regresa a españa dónde y cuándo conseguir las entradas para su nueva gira",
   "alerta por la venta fraudulenta de entradas para el españa  francia en mestalla  levanteemv",
@@ -688,6 +689,7 @@
   "la final del mundial 2030 debe ser en españa sí o sí",
   "la final del mundial 2030 enciende la ira de españa no aceptaremos esta afrenta",
   "la final del mundial 2030 la primera gran batalla deportiva de feijóo",
+  "la final del mundial 2030 se acerca a marruecos españa admite que la balanza no está a nuestro favor",
   "la final del mundial 2030 se convierte en cuestión de estado la gran batalla de barcelona madrid y casablanca",
   "la final del mundial 2030 solo puede ser en españa y va a ser en españa",
   "la guardia civil alerta rabat puede promover otra invasión de ceuta para forzar que la final del mundial sea en marruecos",
@@ -937,5 +939,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 67
+ "comprobaciones_mes": 68
 }
