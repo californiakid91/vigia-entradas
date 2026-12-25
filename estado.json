@@ -1,5 +1,5 @@
 {
- "fallos": 86,
+ "fallos": 87,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -150,6 +150,7 @@
   "el-trofeo-de-los-campeones-se-exhibe-en-la-tierra-de-quien-nos-regalo-nuestra-segunda",
   "el-zambu-cfs-pinatar-cerramientos-abatibles-saca-tajada-de-la-duodecima-jornada",
   "el-zambu-cfs-pinatar-cerramientos-abatibles-se-distancia-aun-mas",
+  "el-zambu-cfs-pinatar-un-lider-intratable-que-suena-con-la-liga-prime-futsal",
   "elfutboldeprimera-programa-15-temporada-5",
   "elfutboldeprimera-programa-16-temporada-5",
   "eloi-gomez-se-luce-en-una-noche-decisiva",
@@ -288,6 +289,7 @@
   "liderato-consistente-en-una-jornada-de-victorias-sobre-la-bocina",
   "los-cuatro-anos-de-gloria-de-luis-de-la-fuente",
   "los-horarios-de-la-jornada-11-de-segunda-federacion",
+  "los-invictos-del-futbol-sala-espanol",
   "los-lideratos-se-consolidan-en-la-segunda-division",
   "los-lideres-resisten",
   "los-mejores-goles-de-la-12a-jornada-en-el-torneo-apertura",
@@ -313,6 +315,7 @@
   "pedri-sobre-adidas-adipure-las-botas-de-futbol-de-cuero-para-el-control-el-primer-toque-y",
   "pleno-de-los-equipos-de-segunda-division",
   "poio-se-prepara-para-acoger-la-supercopa-de-espana-femenina",
+  "previa-con-la-copa-de-espana-en-mente",
   "previa-derbi-de-ciudades-autonomas-por-la-permanencia",
   "previa-duelo-en-lo-mas-alto-de-la-liga-prime-futsal",
   "previa-el-barca-busca-el-segundo-premio",
@@ -399,7 +402,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-25T14:52:51.294250+00:00",
+ "ultima": "2026-12-25T20:18:50.103993+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -678,6 +681,7 @@
   "la fifa evalúa el nou mestalla y balaídos como posibles sedes del mundial 2030",
   "la fifa examina el bernabéu para la final del mundial 2030 frente al camp nou y casablanca",
   "la fifa examina el nou mestalla como instalación clave en la candidatura de valencia para el mundial 2030",
+  "la fifa inspecciona la cartuja tras visitar el país vasco con vistas al mundial 2030 vigo siguiente parada",
   "la fifa no admite dos campos en euskadi para el mundial  norte exprés  noticias de vitoriagasteiz y álava",
   "la fifa realiza una visita técnica al estadio de la cartuja en su apuesta como sede del mundial 2030",
   "la fifa tumba la doble sede para el mundial 2030 ahora les toca a ellos decidir",
@@ -825,12 +829,14 @@
   "netflix sacude el negocio del fútbol millonaria apuesta para transmitir los mundiales 2030 y 2034",
   "netflix se queda el mundial 2030 en estados unidos qué supone y qué no cambia en españa",
   "no lo dejes pasar así puedes comprar boletos para la copa del mundo femenil 2027",
+  "nolberto solano cuestiona que perú dispute partidos de la eliminatoria 2030 en la altura cuál es el sentido",
   "nou mestalla avance de las obras y mundial 2030",
   "nuevo formato de las eliminatorias 2030 conmebol alista revolucionario cambio al estilo liga de naciones",
   "oficial mestalla acogerá en marzo el partido de los campeones del mundo ante francia",
   "oficial mundial con 48 equipos y ya hay 6 clasificadas",
   "oficial sudamérica podría tener hasta ocho selecciones en el mundial 2030",
   "operativo de seguridad en flow fest culmina con 11 detenidos por reventa de boletos",
+  "optimismo en la candidatura del nou mestalla para el mundial 2030  levanteemv",
   "orio estrena su primer plan de acogida y traslada la atención ciudadana a la entrada del ayuntamiento",
   "paco lloret los números del valencia en casa son los peores de la historia  levanteemv",
   "partidazo de la selección para despedirse de mestalla españa se enfrentará a la francia de zidane en los cuartos de final de la nations league",
@@ -857,6 +863,7 @@
   "ramírez asegura que ya se han despachado 15000 entradas para el derbi",
   "rawayana agotó todas las entradas de su gira en el monumental  notifalcon",
   "raza brava se exhibe hoy en el caupolicán horario entradas y cómo será la función",
+  "real madrid condiciona el bernabéu del mundial 2030 a la final",
   "recibimiento multitudinario al real madrid en valncia antes del partido de hoy en mestalla  levanteemv",
   "rels b anuncia tres conciertos en españa por su flakk tour",
   "river hoy venta de entradas vs lanús cambio de planes en pilar y la cuenta pendiente de holan",
@@ -943,5 +950,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 70
+ "comprobaciones_mes": 71
 }
