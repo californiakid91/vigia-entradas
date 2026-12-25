@@ -1,5 +1,5 @@
 {
- "fallos": 85,
+ "fallos": 86,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -294,6 +294,7 @@
   "los-mejores-goles-de-la-jornada-11-en-la-liga-prime-futsal",
   "los-mejores-goles-y-las-mejores-paradas-de-la-jornada-10-0",
   "los-ninos-y-ninas-de-moraleja-disfrutan-del-meetgreet-con-las-jugadoras",
+  "luis-de-la-fuente-brinda-en-estas-navidades-por-todo-lo-conseguido-y-por-los-nuevos-retos",
   "luis-de-la-fuente-el-recorrido-de-la-seleccion-es-muy-largo-y-nos-quedan-muchos-volumenes",
   "maria-mendez-siempre-es-especial-volver-a-riazor",
   "marta-huerta-candidata-mejor-arbitra-uefa-del-ano-0",
@@ -398,7 +399,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-25T07:16:53.086589+00:00",
+ "ultima": "2026-12-25T14:52:51.294250+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -726,6 +727,7 @@
   "las exigencias de la fifa que sacuden el mundial 2030 en españa quieren las llaves de las ciudades",
   "las mesas electorales chocan con el gran premio de motogp en cheste  levanteemv",
   "las premier padel finals de barcelona ya rozan el lleno precios y dónde comprar tus entradas",
+  "las sedes de españa que han renunciado al mundial 2030 por los altos costos",
   "latam football forum llega a montevideo con invitados de lujo actividades y cómo conseguir las entradas",
   "león arranca con problemas rumbo al clausura 2027 recibe sanción de fifa",
   "liga de quito vs independiente del valle precios de los boletos detalles de la venta y apertura de puertas",
@@ -795,6 +797,7 @@
   "mundial 2030 españa quiere añadir dos nuevas ciudades a la lista de candidatas  le360",
   "mundial 2030 fifa conoce en marruecos el resultado de las elecciones españolas",
   "mundial 2030 la fifa confirma el formato y las plazas",
+  "mundial 2030 nueva amenaza de marruecos",
   "mundial 2030 oficializaron a argentina uruguay y paraguay y 8 de 10 sudamericanos tendrían chances",
   "mundial 2030 se mantiene con 48 selecciones pero tendrá varios cambios",
   "mundial 2030 sudamérica podría tener hasta ocho selecciones y la fifa amplió los cupos para la conmebol",
@@ -924,6 +927,7 @@
   "un triunfo histórico para conmebol la fifa le aprobó hasta 8 plazas para el mundial 2030",
   "una nueva era anticipan cambio histórico para eliminatorias sudamericanas rumbo al mundial 2030",
   "vender 29 millones de entradas para asegurar us 600 millones de ganancias la estrategia de sudamérica para convencer a world rugby de organizar el mundial 2035",
+  "visita de la fifa al nou mestalla mundial 2030",
   "vuelan las primeras entradas para el mundial femenino de 2027 en brasil",
   "vueling lanza una nueva ruta entre barcelona y una de las puertas de entrada al desierto marroquí",
   "vuelves a casa en topo tras el encendido de navidad de donostia esta es la entrada que debes utilizar",
@@ -939,5 +943,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 69
+ "comprobaciones_mes": 70
 }
