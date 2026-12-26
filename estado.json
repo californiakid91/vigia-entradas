@@ -1,5 +1,5 @@
 {
- "fallos": 90,
+ "fallos": 91,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -358,6 +358,7 @@
   "segunda-federacion-mantiene-su-rumbo",
   "selecciones-autonomicas",
   "selecciones-de-futbol-playa",
+  "selecciones-femeninas",
   "selecciones-masculinas",
   "sidi-omar-dos-titulos-en-2026-y-la-ambicion-de-seguir-creciendo-en-2027",
   "sidi-omar-no-se-trata-solo-de-ganar-titulos-sino-de-dejar-un-camino-para-las-que-vienen",
@@ -381,6 +382,7 @@
   "ultima-parada-de-2026",
   "ultimo-entrenamiento-antes-de-viajar-leon",
   "ultimos-retoques-antes-de-otra-cita-decisiva",
+  "un-2026-ritmo-de-golazos",
   "un-debut-de-ensueno-para-sonia-bermudez",
   "un-equipo-llamado-espana-campeones-del-mundo-la-historia-de-la-segunda-estrella-llega-el",
   "un-equipo-llamado-espana-campeones-del-mundo-ya-ha-visto-la-luz",
@@ -403,7 +405,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-26T12:57:51.416101+00:00",
+ "ultima": "2026-12-26T17:56:16.485063+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -744,6 +746,7 @@
   "liga de quito vs independiente del valle precios de los boletos detalles de la venta y apertura de puertas",
   "lionel scaloni renovó contrato con la selección argentina hasta el mundial 2030",
   "lionel scaloni será dt de la selección argentina hasta el mundial 2030",
+  "lleno monumental se agotaron las entradas para el universitario vs alianza lima por la final ida de la liga1",
   "llorca si españa organiza un mundial valncia debe ser sede  levanteemv",
   "los aliados inesperados de españa para conseguir la final del mundial 2030",
   "los belenes vivientes que puedes visitar este fin de semana en los pueblos de sevilla horarios entradas y ubicación",
@@ -958,5 +961,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 74
+ "comprobaciones_mes": 75
 }
