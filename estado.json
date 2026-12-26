@@ -1,5 +1,5 @@
 {
- "fallos": 87,
+ "fallos": 88,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -402,7 +402,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-25T20:18:50.103993+00:00",
+ "ultima": "2026-12-26T00:16:14.945049+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -950,5 +950,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 71
+ "comprobaciones_mes": 72
 }
