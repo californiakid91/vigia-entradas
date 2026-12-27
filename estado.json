@@ -1,5 +1,5 @@
 {
- "fallos": 96,
+ "fallos": 97,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -148,6 +148,8 @@
   "el-real-zaragoza-echa-el-cerrojo",
   "el-sorteo-de-cuartos-de-final-de-la-copa-de-la-reina-iberdrola-se-celebrara-el-18-de-enero",
   "el-sur-seeds-el-ejido-da-la-campanada-en-murcia",
+  "el-sur-seeds-el-ejido-estara-en-la-copa-de-espana",
+  "el-sur-seeds-el-ejido-hace-historia-y-saca-el-billete-para-la-copa-de-espana-de-sm-el-rey",
   "el-sur-seeds-el-ejido-sorprende-propios-y-extranos",
   "el-trofeo-de-los-campeones-se-exhibe-en-la-tierra-de-quien-nos-regalo-nuestra-segunda",
   "el-zambu-cfs-pinatar-cerramientos-abatibles-saca-tajada-de-la-duodecima-jornada",
@@ -352,6 +354,7 @@
   "resumenes-jornada-de-duelos-directos-y-goles",
   "resumenes-la-decima-fecha-del-torneo-clausura-en-juego",
   "resumenes-la-jornada-10-de-la-primera-fs-iberdrola-al-detalle",
+  "resumenes-penultima-cita-del-torneo-apertura",
   "resumenes-undecima-fecha-de-la-primera-fs-iberdrola",
   "resumenes-undecima-jornada-del-torneo-apertura",
   "rfefes-retransmitira-el-villarreal-cf-fc-barcelona-b",
@@ -409,7 +412,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-27T18:55:03.866995+00:00",
+ "ultima": "2026-12-27T22:45:45.932644+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -650,6 +653,7 @@
   "fuertes rachas de viento antes del brusco giro invernal con temperaturas de 1 c la aemet activa avisos en la comunitat valenciana  levanteemv",
   "furor por león xiv en el laico uruguay entradas agotadas y hasta un pan en su homenaje",
   "gabriel rufián estoy convencido de que la final del mundial 2030 no se jugará en españa infantino necesitará los votos para su reelección y marruecos es un país influyente",
+  "gana una entrada doble para el ud las palmasrc celta con la provincia",
   "garamendi ante el futuro gobierno del pp y vox afea que a nadie le preocupaba que pablo iglesias se convirtiera en vicepresidente",
   "gran canaria empieza a trazar su camino al mundial 2030 con la creación del comité de sede",
   "gran canaria quema etapas en su camino al mundial 2030",
@@ -809,6 +813,7 @@
   "mestalla será el escenario del españafrancia",
   "mestalla tendrá su última gran noche el templo ché albergará el españafrancia del próximo marzo",
   "miguel ángel ramírez pide disculpas y prevé 1500 aficionados del cd tenerife en el derbi",
+  "miguel ángel ramírez pide perdón a la afición de la ud las palmas por el precio de las entradas del derbi",
   "miles de personas tiñen de verde la gran vía contra la censura en la educación pública  levanteemv",
   "motogp marcha en valncia más allá del asfalto  levanteemv",
   "mourinho lo digo ya la puerta del mercado de invierno está cerrada ni entradas ni salidas",
@@ -977,5 +982,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 80
+ "comprobaciones_mes": 81
 }
