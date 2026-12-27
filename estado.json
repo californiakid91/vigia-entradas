@@ -1,5 +1,5 @@
 {
- "fallos": 95,
+ "fallos": 96,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -116,6 +116,7 @@
   "el-barca-apuntala-la-segunda-posicion",
   "el-barca-confirma-su-presencia-en-la-copa-de-espana-de-zaragoza",
   "el-barca-mantiene-vivo-el-torneo-apertura",
+  "el-barca-sella-su-billete-para-los-playoffs-por-el-titulo",
   "el-barca-y-elpozo-murcia-costa-calida-avanzan-cuartos-de-final-de-la-champions",
   "el-cacereno-villarreal-y-levante-conquistan-las-unicas-victorias-de-la-quinta-jornada",
   "el-camino-de-espana-hacia-el-mundial-de-2027-ya-tiene-destino-el-salvador",
@@ -343,6 +344,7 @@
   "rafael-louzan-preside-en-leon-los-actos-institucionales-con-motivo-del-espana-chile",
   "rafael-louzan-preside-en-madrid-los-actos-institucionales-con-motivo-del-espana-inglaterra",
   "rafael-louzan-protagonista-del-coloquio-con-los-alumnos-de-relaciones-internacionales-en",
+  "rafael-louzan-refuerza-el-compromiso-social-e-inclusivo-de-la-rfef-en-su-visita-canarias",
   "rafael-louzan-visita-la-sede-de-joma-en-toledo",
   "redoble-y-climax-para-orquestar-los-octavos-de-final",
   "resumenes-decimotercer-capitulo-del-torneo-apertura",
@@ -407,7 +409,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-27T14:15:19.042205+00:00",
+ "ultima": "2026-12-27T18:55:03.866995+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -798,6 +800,7 @@
   "mauro silva sobre mundial femenino 2027 en brasil es la oportunidad de una reparación histórica a las injusticias con las mujeres",
   "mayos rescata el del honor ante charros",
   "menos público entradas más caras la estrategia del bara para disparar sus ingresos en el camp nou",
+  "menudo regalo de reyes la provincia sortea tres entradas dobles para el derbi canario",
   "merz admite el error de no facilitar la entrada de ucrania en la otan en 2008",
   "messi vuelve al monumental con inter miami cuánto cuestan las entradas y cómo conseguirlas",
   "mestalla pondrá colofón a más de un siglo con un españafrancia",
@@ -817,6 +820,7 @@
   "mundial 2030 en zaragoza el plan de transporte espera a la designación y la oposición pide conocer el coste",
   "mundial 2030 españa pierde otra de sus sedes previstas",
   "mundial 2030 españa quiere añadir dos nuevas ciudades a la lista de candidatas  le360",
+  "mundial 2030 españa y marruecos pugnan por la final",
   "mundial 2030 fifa conoce en marruecos el resultado de las elecciones españolas",
   "mundial 2030 la fifa confirma el formato y las plazas",
   "mundial 2030 nueva amenaza de marruecos",
@@ -973,5 +977,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 79
+ "comprobaciones_mes": 80
 }
