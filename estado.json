@@ -1,5 +1,5 @@
 {
- "fallos": 93,
+ "fallos": 94,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -405,7 +405,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-27T00:58:35.743057+00:00",
+ "ultima": "2026-12-27T06:56:40.607941+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -856,6 +856,7 @@
   "patrón del fútbol español asegura que no es negociable que la final del mundial 2030 sea fuera de españa",
   "pedro sánchez la lía en el debate con el mundial 2030 e indigna por igual a atléticos y culés",
   "perú analiza jugar eliminatoria al mundial 2030 en cusco",
+  "perú anunció el inicio de la venta de entradas para el amistoso ante panamá en cusco",
   "perú vs panamá se habilitaron las entradas para el amistoso en cusco",
   "philippe diallo enciende la batalla por la final del mundial 2030 y españa se arma con el nuevo escenario",
   "pitbull actuará por primera vez en sevilla fecha y cómo conseguir las entradas para icónica 2027",
@@ -948,6 +949,7 @@
   "un millar de agentes lleva a cabo una operación contra el tráfico de drogas con epicentro en barcelona",
   "un triunfo histórico para conmebol la fifa le aprobó hasta 8 plazas para el mundial 2030",
   "una nueva era anticipan cambio histórico para eliminatorias sudamericanas rumbo al mundial 2030",
+  "universitario inició la venta de entradas para la noche crema 2027 estos son los precios",
   "vender 29 millones de entradas para asegurar us 600 millones de ganancias la estrategia de sudamérica para convencer a world rugby de organizar el mundial 2035",
   "visita de la fifa al nou mestalla mundial 2030",
   "vuelan las primeras entradas para el mundial femenino de 2027 en brasil",
@@ -965,5 +967,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 77
+ "comprobaciones_mes": 78
 }
