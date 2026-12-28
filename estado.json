@@ -1,5 +1,5 @@
 {
- "fallos": 98,
+ "fallos": 99,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -11,6 +11,7 @@
   "aitana-bonmati-volver-disfrutar",
   "aitor-karanka-y-ernesto-valverde-protagonistas-en-el-xxxv-dia-del-entrenadora-alaves-de",
   "al-calor-de-la-emocion-de-segunda-federacion",
+  "alex-gallar-de-profesion-asistidor",
   "antonio-perez-elegido-mejor-jugador-de-2026",
   "arranca-una-jornada-13-de-tres-dias-en-segunda-federacion-futfem",
   "asaltar-riazor-antes-de-bajar-el-telon-de-un-gran-ano",
@@ -290,6 +291,7 @@
   "las-entradas-para-la-copa-de-espana-de-sm-el-rey-2027-la-venta-el-22-de-diciembre",
   "las-federaciones-territoriales-respaldan-la-consulta-de-reduccion-14-equipos-por-grupo-en",
   "las-mejores-paradas-de-la-jornada-11-en-la-liga-prime-futsal",
+  "las-mejores-paradas-de-la-jornada-14-en-el-torneo-apertura",
   "leon-nos-mueve-reune-casi-un-centenar-de-profesionales-en-torno-la-preparacion-fisica-en",
   "liderato-consistente-en-una-jornada-de-victorias-sobre-la-bocina",
   "los-cuatro-anos-de-gloria-de-luis-de-la-fuente",
@@ -298,6 +300,7 @@
   "los-lideratos-se-consolidan-en-la-segunda-division",
   "los-lideres-resisten",
   "los-mejores-goles-de-la-12a-jornada-en-el-torneo-apertura",
+  "los-mejores-goles-de-la-14a-jornada-del-torneo-apertura",
   "los-mejores-goles-de-la-jornada-11-en-la-liga-prime-futsal",
   "los-mejores-goles-y-las-mejores-paradas-de-la-jornada-10-0",
   "los-ninos-y-ninas-de-moraleja-disfrutan-del-meetgreet-con-las-jugadoras",
@@ -412,7 +415,7 @@
   "victoria-golazo-limpio-del-castro-bloques-cando",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-28T02:25:38.638184+00:00",
+ "ultima": "2026-12-28T10:07:03.750380+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -982,5 +985,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 82
+ "comprobaciones_mes": 83
 }
