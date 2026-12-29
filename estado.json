@@ -1,5 +1,5 @@
 {
- "fallos": 101,
+ "fallos": 102,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -36,6 +36,7 @@
   "cecilia-marcos-firma-un-debut-sonado-con-la-seleccion",
   "celtas-da-el-campanazo-de-los-octavos-de-final",
   "christian-imga-regresa-catar-para-estar-en-la-final-del-mundial",
+  "christian-mendez-de-recuperar-el-trono-europeo-al-reto-del-mundial",
   "cierre-de-ano-por-todo-lo-alto-en-segunda-federacion-futfem",
   "claudia-pons-da-la-lista-para-las-jornadas-de-entrenamiento-de-enero",
   "clone-espana-sella-su-pase-cuartos-1-0",
@@ -164,6 +165,7 @@
   "elfutboldeprimera-programa-16-temporada-5",
   "eloi-gomez-se-luce-en-una-noche-decisiva",
   "elpozo-ciudad-de-murcia-mete-al-barca-atletic-en-la-zona-de-descenso",
+  "elpozo-murcia-o-parrulo-ferrol-el-ultimo-billete-para-la-copa-de-espana-se-juega-en",
   "empates-de-esperanza",
   "en-directo-undecima-fecha-de-la-primera-fs-iberdrola",
   "en-vivo-jornada-de-duelos-directos",
@@ -323,6 +325,7 @@
   "nadie-pudo-con-el-illes-balears-palma-futsal",
   "navidades-adelantadas-con-los-dieciseisavos-de-copa",
   "nuevo-dia-de-trabajo-en-las-rozas",
+  "o-parrulo-ferrol-quesos-el-hidalgo-manzanares-dos-equipos-para-un-solo-billete",
   "o-parrulo-ferrol-revelacion-del-torneo-apertura",
   "otro-capitulo-memorable-de-la-copa-del-rey-mapfre",
   "palma-futsal-y-barca-se-citan-en-el-partidazo-de-la-jornada",
@@ -340,6 +343,7 @@
   "previa-la-lucha-por-los-puestos-de-playoffs-protagonizara-el-fin-de-semana",
   "previa-la-primera-fs-iberdrola-afronta-una-undecima-jornada-repleta-de-duelos-decisivos",
   "previa-partido-inedito-ilusion-intacta",
+  "previa-penultima-oportunidad-para-la-copa-de-espana-de-sm-el-rey",
   "previa-primera-oportunidad-de-aliron",
   "proximidad-y-emocion-la-espera-de-los-campeones",
   "punto-para-una-batalla-por-las-semifinales",
@@ -423,7 +427,7 @@
   "y-en-2026-volvimos-tocar-el-cielo",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-29T03:16:49.416758+00:00",
+ "ultima": "2026-12-29T11:18:39.597616+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -636,6 +640,7 @@
   "feijóo defiende que españa debe retirarse de la organización del mundial 2030 si la final es en marruecos",
   "feijóo dice que españa debe renunciar a organizar el mundial 2030 si la final es en marruecos",
   "feijóo exige a sánchez que asegure la final del mundial 2030 en españa y el presidente apuesta por el bernabéu",
+  "feijóo prioridad mundial 2030",
   "feijóo promete desde el hierro reformar las leyes para devolver a los menores migrantes  levanteemv",
   "feijóo reclama para españa la final del mundial 2030 y acusa al gobierno de no haberla negociado",
   "feijóo si la final del mundial 2030 no es en españa deberíamos retirarnos de la organización",
@@ -995,8 +1000,9 @@
   "ya hay fecha y hora para el españa  francia de la nations league en mestalla cuándo salen las entradas a la venta  levanteemv",
   "yael falcón pérez será el árbitro de la final del torneo clausura entre river y rosario central",
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede",
+  "zaragoza deberá reforzar el alojamiento durante el mundial 2030 recomiendan acuerdos con huesca y calatayud y más laxitud con los pisos turísticos",
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 85
+ "comprobaciones_mes": 86
 }
