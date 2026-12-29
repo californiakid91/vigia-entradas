@@ -1,5 +1,5 @@
 {
- "fallos": 100,
+ "fallos": 101,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -423,7 +423,7 @@
   "y-en-2026-volvimos-tocar-el-cielo",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-28T20:47:23.764824+00:00",
+ "ultima": "2026-12-29T03:16:49.416758+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -584,6 +584,7 @@
   "el transporte público será gratis durante el mundial 2030 en zaragoza para quien tenga entradas de los partidos",
   "el valencia activa tres operaciones para cambiar su futuro pitchwise acciona y el mundial",
   "el violinista andré rieu regresará al roig arena de valencia el 21 de enero de 2028  levanteemv",
+  "eliminatorias 2030 conmebol proyecta nuevo formato de cupos con perú en la pelea",
   "eliminatorias conmebol rumbo al mundial 2030 el nuevo formato al estilo nations league y el título que estará en juego",
   "entradas para el alianza lima vs universitario por la final de la liga 1 2026 en matute precios y dónde comprar",
   "entradas para la despedida de carlos tevez  con messi confirmado precios y link oficial a la fila virtual",
@@ -997,5 +998,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 84
+ "comprobaciones_mes": 85
 }
