@@ -1,5 +1,5 @@
 {
- "fallos": 102,
+ "fallos": 103,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -28,6 +28,7 @@
   "audios-de-las-revisiones-var-de-la-19a-jornada-en-segunda-division-de-la-temporada-0",
   "australia-argentina-y-malaui-rivales-de-espana-en-el-mundial",
   "barca-inter-jp-financial-un-clasico-con-la-segunda-plaza-en-juego",
+  "biwenger-fantasy-oficial-de-la-liga-prime-futsal-1",
   "broche-goleador-de-la-sub-17-ante-el-juvenil-del-noia-portus-apostoli-8-1",
   "cambio-en-la-lista-de-jesus-velasco-para-el-partido-en-macedonia-del-norte",
   "casi-todos-los-de-arriba-cumplen-en-segunda-division",
@@ -427,7 +428,7 @@
   "y-en-2026-volvimos-tocar-el-cielo",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-29T11:18:39.597616+00:00",
+ "ultima": "2026-12-29T18:56:26.838200+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -539,6 +540,7 @@
   "el alcalde de sevilla mantiene la apuesta por el mundial de 2030 con una inversión de casi 100 millones para cumplir con la fifa si nos plantean nuevas exigencias habría que planteárselo",
   "el alcalde nacionalista de san sebastián retira a anoeta del mundial 2030 por la fortaleza de decidir hemos dicho que no",
   "el athletic habilita la compra online de entradas adaptadas en san mamés",
+  "el bernabéu es pequeño para albergar la final del mundial 2030",
   "el buque med emre llega a cartagena comienza la operación de entrada y amarre en el puerto",
   "el bus y el tranvía serán gratis en zaragoza para quienes tengan entradas para los partidos del mundial 2030",
   "el camp nou posible sede de la final del mundial 2030",
@@ -689,6 +691,7 @@
   "inseguridad en los pueblos  levanteemv",
   "javier aguirre y braulio vázquez hacen fuerza para levantar el ánimo en el valencia cf  levanteemv",
   "jennifer lópez en icónica occident sevilla fest 2027 las entradas salen a la venta el 9 de diciembre",
+  "joseph blatter acusa al real madrid de chantajear a la fifa por la final del mundial 2030",
   "josé soriano toma posesión como decano del colegio de abogados de valencia para un segundo mandato  levanteemv",
   "juanma castaño sobre el debate a cuatro y la final del mundial 2030 en españa la trampa de feijóo iba por otro lado y pedro sánchez ha pisado otro cepo",
   "jungle jorge drexler y ezra collective primeras confirmaciones del crulla 2027",
@@ -798,6 +801,7 @@
   "louzán no albergar la final del mundial 2030 sería injusto e inaceptable",
   "louzán no duda la final del mundial 2030 solo puede ser en madrid o barcelona",
   "louzán no garantiza que gran canaria sea sede del mundial 2030 hay que ser cautos y esperar",
+  "louzán planta cara a marruecos y reivindica la final del mundial 2030 para españa este mundial pertenece al continente europeo",
   "louzán reclama a fifa que la final del mundial 2030 se juegue en españa",
   "louzán rfef sueña con una final del mundial 2030 en el spotify camp nou",
   "louzán sitúa la final del mundial 2030 en madrid o en barcelona",
@@ -899,6 +903,7 @@
   "preventa 31 minutos en el claro arena a qué hora empieza y dónde comprar entradas",
   "puede ir público al sorteo de la lotería de navidad 2026 y cómo acudir",
   "puente del centenario se40 tren al aeropuerto o el mundial 2030 los retos del nuevo gobierno de feijóo en sevilla",
+  "quedan menos de 500 entradas a la venta",
   "racing y boca definen el trofeo de campeonas cuándo se juega cómo ver y dónde comprar las entradas",
   "rafa nadal lo único que quiero es ser un buen padre  levanteemv",
   "rafa nadal sólo veo partidos que me puedan despertar un poquito de ilusión  levanteemv",
@@ -987,6 +992,7 @@
   "una nueva era anticipan cambio histórico para eliminatorias sudamericanas rumbo al mundial 2030",
   "universitario inició la venta de entradas para la noche crema 2027 estos son los precios",
   "vender 29 millones de entradas para asegurar us 600 millones de ganancias la estrategia de sudamérica para convencer a world rugby de organizar el mundial 2035",
+  "verstappen revoluciona daytona",
   "visita de la fifa al nou mestalla mundial 2030",
   "vuelan las primeras entradas para el mundial femenino de 2027 en brasil",
   "vueling lanza una nueva ruta entre barcelona y una de las puertas de entrada al desierto marroquí",
@@ -1004,5 +1010,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 86
+ "comprobaciones_mes": 87
 }
