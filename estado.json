@@ -1,5 +1,5 @@
 {
- "fallos": 106,
+ "fallos": 107,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -40,6 +40,7 @@
   "christian-imga-regresa-catar-para-estar-en-la-final-del-mundial",
   "christian-mendez-de-recuperar-el-trono-europeo-al-reto-del-mundial",
   "cierre-de-ano-por-todo-lo-alto-en-segunda-federacion-futfem",
+  "claudia-pina-seguro-de-gol",
   "claudia-pons-brinda-por-un-2027-que-traiga-nuevos-exitos",
   "claudia-pons-da-la-lista-para-las-jornadas-de-entrenamiento-de-enero",
   "clone-espana-sella-su-pase-cuartos-1-0",
@@ -278,6 +279,7 @@
   "la-rfef-llega-un-acuerdo-de-colaboracion-con-luckia",
   "la-rfef-lleva-la-exposicion-reyes-del-mundo-gran-canaria",
   "la-rfef-llevara-el-museo-de-la-seleccion-al-corazon-de-madrid",
+  "la-rfef-pone-en-conocimiento-de-la-agencia-de-proteccion-de-datos-un-incidente-de",
   "la-rfef-presente-en-el-uefa-share-grassroots-disability-football-development-celebrado-en",
   "la-rfef-protagoniza-el-encuentro-navideno-de-la-camara-de-comercio-de-madrid-sois-un",
   "la-rfef-reafirma-su-vocacion-solidaria-con-una-nueva-accion-social-junto-unicef",
@@ -434,7 +436,7 @@
   "y-en-2026-volvimos-tocar-el-cielo",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-30T14:10:02.920685+00:00",
+ "ultima": "2026-12-30T20:46:02.676982+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -1027,5 +1029,5 @@
   "zaragoza podría generar unos 440 millones de euros de actividad económica por ser sede del mundial 2030"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 90
+ "comprobaciones_mes": 91
 }
