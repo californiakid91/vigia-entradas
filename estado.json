@@ -1,5 +1,5 @@
 {
- "fallos": 104,
+ "fallos": 105,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -429,7 +429,7 @@
   "y-en-2026-volvimos-tocar-el-cielo",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-30T00:07:09.409731+00:00",
+ "ultima": "2026-12-30T06:07:49.198731+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -532,6 +532,7 @@
   "decisión salomónica para la final del mundial 2030 la primera parte se disputará en españa y la segunda en marruecos",
   "del sáhara al mundial 2030 unas elecciones españolas con implicaciones estratégicas para marruecos",
   "dellafuente vende en una hora las entradas para sus cinco conciertos en el movistar arena",
+  "demasiado ruido alrededor del mundial 2030",
   "detectan webs fraudulentas que ofrecen entradas para el españafrancia en mestalla",
   "dinh bac brilla y ayuda al cahn a acercarse al primer puesto 6 equipos obtienen la entrada especial de la fifa para la copa mundial de 2030",
   "don omar en panamá fanáticos denuncian fallas en la preventa de boletos",
@@ -543,6 +544,7 @@
   "el alcalde nacionalista de san sebastián retira a anoeta del mundial 2030 por la fortaleza de decidir hemos dicho que no",
   "el athletic habilita la compra online de entradas adaptadas en san mamés",
   "el bernabéu es pequeño para albergar la final del mundial 2030",
+  "el bernabéu quiere la final del mundial 2030 pero le faltan 1703 asientos",
   "el buque med emre llega a cartagena comienza la operación de entrada y amarre en el puerto",
   "el bus y el tranvía serán gratis en zaragoza para quienes tengan entradas para los partidos del mundial 2030",
   "el camp nou posible sede de la final del mundial 2030",
@@ -924,6 +926,7 @@
   "raza brava se exhibe hoy en el caupolicán horario entradas y cómo será la función",
   "real madrid condiciona el bernabéu del mundial 2030 a la final",
   "real madrid condiciona la cesión del santiago bernabéu para el mundial 2030",
+  "real madrid to hold opendoor training session at valdebebas on december 31st",
   "recibimiento multitudinario al real madrid en valncia antes del partido de hoy en mestalla  levanteemv",
   "rels b anuncia tres conciertos en españa por su flakk tour",
   "resumen semanal netflix obtiene los derechos de la copa mundial y un partido de la nfl registra una media de 165 millones de espectadores",
@@ -1015,5 +1018,5 @@
   "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 88
+ "comprobaciones_mes": 89
 }
