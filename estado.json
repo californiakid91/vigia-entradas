@@ -1,5 +1,5 @@
 {
- "fallos": 105,
+ "fallos": 106,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -14,6 +14,7 @@
   "al-calor-de-la-emocion-de-segunda-federacion",
   "alex-gallar-de-profesion-asistente",
   "alex-gallar-de-profesion-asistidor",
+  "alex-monerris-la-finta-y-el-sprint",
   "antonio-perez-elegido-mejor-jugador-de-2026",
   "arranca-una-jornada-13-de-tres-dias-en-segunda-federacion-futfem",
   "asaltar-riazor-antes-de-bajar-el-telon-de-un-gran-ano",
@@ -39,6 +40,7 @@
   "christian-imga-regresa-catar-para-estar-en-la-final-del-mundial",
   "christian-mendez-de-recuperar-el-trono-europeo-al-reto-del-mundial",
   "cierre-de-ano-por-todo-lo-alto-en-segunda-federacion-futfem",
+  "claudia-pons-brinda-por-un-2027-que-traiga-nuevos-exitos",
   "claudia-pons-da-la-lista-para-las-jornadas-de-entrenamiento-de-enero",
   "clone-espana-sella-su-pase-cuartos-1-0",
   "consulta-el-orden-de-juego-de-la-jornada-12-en-primera-federacion-iberdrola",
@@ -109,6 +111,7 @@
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-sabado-5-de-diciembre-en",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-sabado-5-de-diciembre-en-0",
   "diciembre-pone-el-broche-de-oro-la-segunda-femenina",
+  "diego-martinez-el-verdadero-reto-es-dar-continuidad-estos-exitos",
   "disfruta-de-los-cesa-sub-14-femenino",
   "doce-equipos-para-seis-plazas",
   "dorsales-confirmados-pra-el-espana-chile-de-leon",
@@ -117,6 +120,7 @@
   "duelo-de-dependientes-en-futsal-rfef",
   "ebrima-brilla-ante-marruecos",
   "el-2026-echa-el-cierre",
+  "el-amigo-invisible-de-la-seleccion-espanola",
   "el-arbitraje-espanol-al-frente-de-la-elite-europea",
   "el-area-de-entrenadores-de-la-rfef-homenajea-luis-de-la-fuente-y-al-resto-de",
   "el-barca-apuntala-la-segunda-posicion",
@@ -162,6 +166,7 @@
   "el-zambu-cfs-pinatar-cerramientos-abatibles-saca-tajada-de-la-duodecima-jornada",
   "el-zambu-cfs-pinatar-cerramientos-abatibles-se-distancia-aun-mas",
   "el-zambu-cfs-pinatar-un-lider-intratable-que-suena-con-la-liga-prime-futsal",
+  "eleva-el-plan-de-accion-de-futbol-femenino-para-2026-2030",
   "elfutboldeprimera-programa-15-temporada-5",
   "elfutboldeprimera-programa-16-temporada-5",
   "eloi-gomez-se-luce-en-una-noche-decisiva",
@@ -429,7 +434,7 @@
   "y-en-2026-volvimos-tocar-el-cielo",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-30T06:07:49.198731+00:00",
+ "ultima": "2026-12-30T14:10:02.920685+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -508,6 +513,7 @@
   "conmebol podría tener hasta ocho selecciones en el mundial 2030",
   "conmebol prepara cambios para las eliminatorias al mundial 2030",
   "conmebol puede tener hasta 8 selecciones en el mundial 2030 tras decisión del consejo de la fifa",
+  "conmebol tendrá hasta ocho cupos para el mundial 2030 estos son los tres impactos deportivos del día",
   "conmebol tendrá seis plazas directas y dos repechajes para el mundial 2030",
   "consum prevé aumentar un 15 las ventas de cítricos durante la campaña 20262027  levanteemv",
   "copa del mundo méxico resultados y rumbo al mundial 2030",
@@ -521,6 +527,7 @@
   "cuánto costará el mundial 2030 a zaragoza la ciudad sigue sin cifras sobre la financiación",
   "cuánto cuesta ir al mundial 2030 lo que eeuu enseña a los aficionados",
   "cádiz vende entradas del coac 2027 en la sede del ifef",
+  "cómo comprar entradas para el real ávila  real madrid y cuánto cuestan para ver el partido de copa del rey",
   "cómo comprar entradas para la clasificación europea al mundial femenino 2027 fechas precios y más",
   "cómo conseguir entradas para el entrenamiento del real madrid a puerta abierta fechas plazos y precio",
   "cómo conseguir entradas para el mundial de dardos de la pdc 202627 calendario completo con el gary anderson contra michael smith y el gian van veen contra henry coates precios en alexandra palace y más",
@@ -694,6 +701,7 @@
   "impunidad fiscal sin inversión de fifa y control del calendario por qué ya 3 ciudades de españa renuncia",
   "inglaterra arrebata a españa la final four de la liga de naciones de fútbol",
   "inició la venta para la final del torneo clausura en el estadio único cuánto cuestan las entradas",
+  "insausti sobre la renuncia de donostia al mundial 2030 donostia 1fifa 0",
   "inseguridad en los pueblos  levanteemv",
   "javier aguirre y braulio vázquez hacen fuerza para levantar el ánimo en el valencia cf  levanteemv",
   "jennifer lópez en icónica occident sevilla fest 2027 las entradas salen a la venta el 9 de diciembre",
@@ -1015,8 +1023,9 @@
   "yael falcón pérez será el árbitro de la final del torneo clausura entre river y rosario central",
   "zaragoza cada vez más cerca del mundial 2030 sabrá en mayo de 2027 si es sede",
   "zaragoza deberá reforzar el alojamiento durante el mundial 2030 recomiendan acuerdos con huesca y calatayud y más laxitud con los pisos turísticos",
-  "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer"
+  "zaragoza defiende su solvencia como sede del mundial 2030 a pesar de las exigencias de la fifa es un esfuerzo que hay que hacer",
+  "zaragoza podría generar unos 440 millones de euros de actividad económica por ser sede del mundial 2030"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 89
+ "comprobaciones_mes": 90
 }
