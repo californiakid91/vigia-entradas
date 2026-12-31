@@ -1,10 +1,11 @@
 {
- "fallos": 110,
+ "fallos": 111,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
   "2026-ano-del-quinto-europeo-consecutivo",
   "2026-el-ano-en-que-espana-volvio-conquistar-el-mundo",
+  "2026-historico-doblete-del-jaen-paraiso-interior-el-barca-levanto-la-liga-y-el-jimbee",
   "2026-un-ano-cargado-de-golazos",
   "2026-un-ano-para-la-historia",
   "a-90-minutos-de-la-gran-final",
@@ -333,6 +334,7 @@
   "mas-de-siete-mil-jovenes-disfrutan-del-trofeo-mundialista-en-santiago-de-compostela",
   "mediamos-diciembre-con-la-vuelta-de-los-cesa",
   "melilla-cd-torreblanca-atletico-navalcarnero-y-castro-bloques-cando-se-reafirman-en-la",
+  "melilla-cd-torreblanca-y-atletico-navalcarnero-brillantes-campeones",
   "mon-barreiro-da-la-lista-de-la-sub-17-para-los-entrenamientos-de-diciembre",
   "mundial-sub-17-espana-uzbekistan",
   "murcia-recibe-la-exposicion-reyes-del-mundo",
@@ -446,7 +448,7 @@
   "y-en-2026-volvimos-tocar-el-cielo",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-31T16:19:46.883926+00:00",
+ "ultima": "2026-12-31T21:58:42.257998+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -1054,5 +1056,5 @@
   "zaragoza podría generar unos 440 millones de euros de actividad económica por ser sede del mundial 2030"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 94
+ "comprobaciones_mes": 95
 }
