@@ -1,9 +1,10 @@
 {
- "fallos": 109,
+ "fallos": 110,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
   "2026-ano-del-quinto-europeo-consecutivo",
+  "2026-el-ano-en-que-espana-volvio-conquistar-el-mundo",
   "2026-un-ano-cargado-de-golazos",
   "2026-un-ano-para-la-historia",
   "a-90-minutos-de-la-gran-final",
@@ -112,6 +113,7 @@
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-sabado-5-de-diciembre-en",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-sabado-5-de-diciembre-en-0",
   "diciembre-pone-el-broche-de-oro-la-segunda-femenina",
+  "dieciseis-aspirantes-dos-plazas-y-una-cita-en-zaragoza",
   "diego-martinez-el-verdadero-reto-es-dar-continuidad-estos-exitos",
   "disfruta-de-los-cesa-sub-14-femenino",
   "doce-equipos-para-seis-plazas",
@@ -135,6 +137,7 @@
   "el-coi-elige-al-futsal-entre-los-nueve-deportes-candidatos-ser-olimpicos-en-2032",
   "el-cuadro-de-octavos-de-final-de-la-copa-del-rey-mapfre-queda-definido",
   "el-derbi-de-la-region-no-conforma-nadie",
+  "el-deseo-de-sonia-bermudez-para-2027-revalidar-el-titulo-en-brasil",
   "el-destiny-en-sus-manos",
   "el-espanyol-b-alcanza-el-liderato-y-el-castellon-b-protagoniza-una-remontada-0",
   "el-family-cash-alzira-se-agarra-la-zona-de-ascenso",
@@ -365,6 +368,7 @@
   "quinteto-ideal-de-la-jornada-12-en-la-liga-prime-futsal",
   "quinteto-ideal-de-la-jornada-13-en-la-primera-fs-iberdrola",
   "quinteto-ideal-de-la-jornada-14-en-la-liga-prime-futsal",
+  "quinteto-ideal-de-la-ultima-jornada-del-torneo-apertura",
   "rafael-louzan-el-futbol-espanol-no-tiene-limites-si-trabaja-unido",
   "rafael-louzan-encabeza-los-actos-institucionales-con-motivo-del-espana-venezuela",
   "rafael-louzan-felicita-la-navidad-en-nombre-del-futbol-espanol-hemos-unido-un-pais-entero",
@@ -427,9 +431,11 @@
   "un-unico-sorteo-marcara-el-camino-hacia-la-final-de-la-copa-del-rey-juvenil",
   "una-despedida-de-ano-con-la-emocion-al-rojo-vivo",
   "una-estrella-para-el-recuerdo",
+  "una-euro-perfecta-para-cerrar-una-sequia-de-10-anos",
   "una-historia-base-de-goles",
   "una-racha-para-la-ilusion",
   "una-seleccion-de-presente-y-futuro",
+  "unete-la-liga-prime-futsal-oficial-de-biwenger-fantasy",
   "unificacion-de-criterio-3-temporada-20262027",
   "union-africa-ceuti-melistar-fs-duelo-de-necesitados",
   "union-para-despedir-el-ano",
@@ -440,7 +446,7 @@
   "y-en-2026-volvimos-tocar-el-cielo",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2026-12-31T08:06:37.588819+00:00",
+ "ultima": "2026-12-31T16:19:46.883926+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -464,6 +470,7 @@
   "adiós al vallado y las zonas de tierra el estadio de la cartuja de sevilla luce accesos renovados para el betis los conciertos y el mundial 2030",
   "afa aumentó las entradas generales para 2027",
   "aguirre danos una alegría  levanteemv",
+  "aguirre encuentra soluciones en la recuperación individual",
   "alejandro sanz regresa a españa dónde y cuándo conseguir las entradas para su nueva gira",
   "alerta por la venta fraudulenta de entradas para el españa  francia en mestalla  levanteemv",
   "alertan de una estafa con entradas falsas para ver el españafrancia en mestalla",
@@ -684,6 +691,7 @@
   "fifa examina los estadios de marruecos para el mundial 2030",
   "fifa frena el plan de un mundial 2030 de 64 equipos serán 48 con cupos acordados",
   "fifa frena mundial 2030 de 64 equipos",
+  "fifa habilita a ñublense y cienciano para fichar en 2027",
   "fifa hasta 25 millones de dólares para la federación de bosnia",
   "fifa multiplicó por cinco la recaudación por entradas del mundial 2026 us5100 millones y un negocio récord de us15000 millones",
   "fifa oficializó a argentina en el mundial 2030 y cambia la planificación de scaloni",
@@ -787,6 +795,7 @@
   "la rfef se reúne de urgencia por el mundial 2030 entre los avisos del pp si nos quitan la final españa no debería organizarlo",
   "la selección española se despedirá de mestalla a lo grande fecha del partido entradas y posible rival de la roja",
   "la selección española se despedirá de mestalla en su partido de la nations league contra francia",
+  "la selección nacional de vietnam intenta llenar el vacío con la esperanza de clasificarse para la copa mundial de 2030",
   "la selección se despedirá de mestalla",
   "largas filas y denuncias de desorganización en venta de entradas para shakira en venezuela",
   "las cinco ventajas del spotify camp nou para ser la sede de la final del mundial 2030 mejor que el bernabéu",
@@ -884,6 +893,7 @@
   "mundial 2030 la fifa confirma el formato y las plazas",
   "mundial 2030 nueva amenaza de marruecos",
   "mundial 2030 oficializaron a argentina uruguay y paraguay y 8 de 10 sudamericanos tendrían chances",
+  "mundial 2030 philippe diallo candidato de la uefa a la presidencia de la fifa enfría las ambiciones españolas para la final  le360",
   "mundial 2030 se mantiene con 48 selecciones pero tendrá varios cambios",
   "mundial 2030 sudamérica podría tener hasta ocho selecciones y la fifa amplió los cupos para la conmebol",
   "mundial 2030 sudamérica tendría ocho cupos con tres plazas directas y dos repechajes",
@@ -1044,5 +1054,5 @@
   "zaragoza podría generar unos 440 millones de euros de actividad económica por ser sede del mundial 2030"
  ],
  "latido": "2026-12",
- "comprobaciones_mes": 93
+ "comprobaciones_mes": 94
 }
