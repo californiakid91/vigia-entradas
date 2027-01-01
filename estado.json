@@ -1,5 +1,5 @@
 {
- "fallos": 113,
+ "fallos": 114,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -109,6 +109,8 @@
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-miercoles-2-de-la-segunda",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-sabado-19-de-diciembre-en",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-sabado-19-de-diciembre-en-0",
+  "designaciones-estos-son-los-arbitros-para-los-partidos-del-sabado-2-de-enero-en-primera",
+  "designaciones-estos-son-los-arbitros-para-los-partidos-del-sabado-2-de-enero-en-segunda",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-sabado-28-de-noviembre-en",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-sabado-28-de-noviembre-en-0",
   "designaciones-estos-son-los-arbitros-para-los-partidos-del-sabado-5-de-diciembre-en",
@@ -422,6 +424,7 @@
   "ultima-parada-de-2026",
   "ultimo-entrenamiento-antes-de-viajar-leon",
   "ultimos-retoques-antes-de-otra-cita-decisiva",
+  "un-2026-para-enmarcar",
   "un-2026-ritmo-de-golazos",
   "un-debut-de-ensueno-para-sonia-bermudez",
   "un-equipo-llamado-espana-campeones-del-mundo-la-historia-de-la-segunda-estrella-llega-el",
@@ -448,7 +451,7 @@
   "y-en-2026-volvimos-tocar-el-cielo",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2027-01-01T10:09:02.870622+00:00",
+ "ultima": "2027-01-01T18:10:18.963443+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -737,6 +740,7 @@
   "kozo tashima la final del mundial 2030 debe decidirse con transparencia",
   "kozo tashima oficializa su candidatura para desafiar a gianni infantino por la presidencia de la fifa",
   "la banda de rock ultraligera actuará en el movistar arena de madrid en septiembre de 2027 dentro de su nueva gira",
+  "la batalla por la final del mundial 2030 los 1703 asientos del bernabéu el techo del camp nou y el gigante de marruecos",
   "la baza secreta de laporta para la final del mundial 2030 cómo el spotify camp nou podría superar al bernabéu y generar 100 millones extra  madridbarcelona",
   "la bombonera semivacía en argentinauruguay apenas 24000 entradas vendidas y populares a 95000",
   "la candidatura de vigo al mundial 2030 desata una guerra política acusaciones entre psoe y pp",
@@ -1059,5 +1063,5 @@
   "zaragoza podría generar unos 440 millones de euros de actividad económica por ser sede del mundial 2030"
  ],
  "latido": "2027-01",
- "comprobaciones_mes": 2
+ "comprobaciones_mes": 3
 }
