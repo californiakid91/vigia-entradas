@@ -1,5 +1,5 @@
 {
- "fallos": 114,
+ "fallos": 115,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -162,6 +162,7 @@
   "el-posado-mas-especial",
   "el-premio-de-no-rendirse",
   "el-presidente-de-la-rfef-recibe-sm-el-rey-su-llegada-al-estadio-metropolitano",
+  "el-primer-objetivo-del-ano",
   "el-proyecto-formacion-itinerante-entrenadores-rfef-aterriza-en-el-rc-deportivo-que-dirige",
   "el-quesos-el-hidalgo-manzanares-se-sube-al-tren-de-la-copa",
   "el-rc-deportivo-y-el-sevilla-fc-caminan-hacia-los-cuartos-de-final",
@@ -258,6 +259,7 @@
   "juanpi-cobarro-y-uge-comparten-el-trono-goleador-de-segunda-division",
   "junior-el-heroe-de-una-noche-para-la-historia",
   "juveniles-futbol-11",
+  "la-alegria-de-la-primera-vez-1",
   "la-asamblea-del-futbol-espanol-aprueba-el-presupuesto-mas-alto-de-la-historia-de-la-rfef",
   "la-carta-los-reyes",
   "la-competicion-entra-en-ebullicion",
@@ -451,7 +453,7 @@
   "y-en-2026-volvimos-tocar-el-cielo",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2027-01-01T18:10:18.963443+00:00",
+ "ultima": "2027-01-01T23:34:50.415708+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -1063,5 +1065,5 @@
   "zaragoza podría generar unos 440 millones de euros de actividad económica por ser sede del mundial 2030"
  ],
  "latido": "2027-01",
- "comprobaciones_mes": 3
+ "comprobaciones_mes": 4
 }
