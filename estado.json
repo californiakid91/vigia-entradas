@@ -1,5 +1,5 @@
 {
- "fallos": 112,
+ "fallos": 113,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -448,7 +448,7 @@
   "y-en-2026-volvimos-tocar-el-cielo",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2027-01-01T02:33:30.501059+00:00",
+ "ultima": "2027-01-01T10:09:02.870622+00:00",
  "aviso_bloqueo_enviado": true,
  "fallos_google": 0,
  "google_vistos": [
@@ -862,6 +862,7 @@
   "marruecos intensifica su guerra contra españa por el mundial 2030 y ahora ataca al bernabéu en el partido ante el alavés fue evidente",
   "marruecos lanza su primer aviso a feijóo por el sáhara vox y el mundial 2030",
   "marruecos no se conforma con la final del mundial 2030 la segunda amenaza para españa coge forma por partida doble",
+  "marruecos nos quita la final la morofobia en la prensa española de ceuta al mundial 2030  le360",
   "marruecos presiona a la fifa para llevarse la final del mundial 2030 y una semifinal en tánger",
   "marruecos ve más cerca la final del mundial 2030 se crece tras la visita de fifa y se regocija del baile de sedes en españa",
   "marruecos ya se ve con la final del mundial 2030 y saca pecho a costa del caos de sedes en españa",
@@ -932,6 +933,7 @@
   "operativo de seguridad en flow fest culmina con 11 detenidos por reventa de boletos",
   "optimismo en la candidatura del nou mestalla para el mundial 2030  levanteemv",
   "orio estrena su primer plan de acogida y traslada la atención ciudadana a la entrada del ayuntamiento",
+  "paco díez contundente con la final del mundial 2030 no podemos permitir que nos traten así",
   "paco lloret los números del valencia en casa son los peores de la historia  levanteemv",
   "partidazo de la selección para despedirse de mestalla españa se enfrentará a la francia de zidane en los cuartos de final de la nations league",
   "patrón del fútbol español asegura que no es negociable que la final del mundial 2030 sea fuera de españa",
@@ -1057,5 +1059,5 @@
   "zaragoza podría generar unos 440 millones de euros de actividad económica por ser sede del mundial 2030"
  ],
  "latido": "2027-01",
- "comprobaciones_mes": 1
+ "comprobaciones_mes": 2
 }
