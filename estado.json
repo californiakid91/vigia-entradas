@@ -1,5 +1,5 @@
 {
- "fallos": 115,
+ "fallos": 116,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -453,9 +453,9 @@
   "y-en-2026-volvimos-tocar-el-cielo",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2027-01-01T23:34:50.415708+00:00",
+ "ultima": "2027-01-02T03:41:14.936221+00:00",
  "aviso_bloqueo_enviado": true,
- "fallos_google": 0,
+ "fallos_google": 1,
  "google_vistos": [
   "2 entradas dobles liga femenina baxi ferrol 1912",
   "2030 world cup hosting opens the door to record south american representation",
@@ -1065,5 +1065,5 @@
   "zaragoza podría generar unos 440 millones de euros de actividad económica por ser sede del mundial 2030"
  ],
  "latido": "2027-01",
- "comprobaciones_mes": 4
+ "comprobaciones_mes": 5
 }
