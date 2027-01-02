@@ -1,5 +1,5 @@
 {
- "fallos": 116,
+ "fallos": 117,
  "fallos_noticias": 0,
  "noticias_vistas": [
   "1328-Days-Unbeaten",
@@ -62,6 +62,7 @@
   "cuarta-edicion-del-torneo-ciudad-del-futbol",
   "cuestion-de-dinamicas",
   "daniel-lidera-la-carrera-por-el-gol-en-el-torneo-apertura",
+  "daniel-maximo-goleador-del-torneo-apertura-con-17-goles",
   "david-gordo-el-grupo-nos-obliga-estar-al-maximo-desde-el-inicio",
   "definido-el-camino-de-espana-hacia-la-euro-2028",
   "dener-en-lo-mas-alto-de-la-lista-de-maximos-goleadores",
@@ -144,6 +145,7 @@
   "el-destiny-en-sus-manos",
   "el-espanyol-b-alcanza-el-liderato-y-el-castellon-b-protagoniza-una-remontada-0",
   "el-family-cash-alzira-se-agarra-la-zona-de-ascenso",
+  "el-futbol-sala-femenino-regresa-en-enero-con-un-exigente-calendario",
   "el-illes-balears-palma-futsal-acaricia-el-apertura",
   "el-illes-balears-palma-futsal-casi-echa-el-cierre-al-apertura",
   "el-illes-balears-palma-futsal-completa-un-torneo-apertura-perfecto",
@@ -283,6 +285,7 @@
   "la-nucia-asalta-el-liderato-y-el-recreativo-de-huelva-cierra-el-ano-en-lo-mas-alto",
   "la-penultima-del-ano",
   "la-primera-federacion-tendra-presencia-en-los-dieciseisavos-de-copa",
+  "la-primera-fs-iberdrola-como-regalo-de-reyes",
   "la-real-federacion-de-castilla-y-leon-de-futbol-celebra-el-v-dia-del-entrenador",
   "la-real-sociedad-b-remonta-ante-la-fundacion-canaria-cd-tenerife-en-su-encuentro-aplazado",
   "la-rfef-contara-con-el-presupuesto-mas-alto-de-la-historia-de-433-millones-gracias-la",
@@ -453,9 +456,9 @@
   "y-en-2026-volvimos-tocar-el-cielo",
   "zaragoza-albergara-el-vi-congreso-internacional-de-entrenadores-de-futbol-sala-el-12-y-13"
  ],
- "ultima": "2027-01-02T03:41:14.936221+00:00",
+ "ultima": "2027-01-02T10:50:49.473764+00:00",
  "aviso_bloqueo_enviado": true,
- "fallos_google": 1,
+ "fallos_google": 0,
  "google_vistos": [
   "2 entradas dobles liga femenina baxi ferrol 1912",
   "2030 world cup hosting opens the door to record south american representation",
@@ -542,6 +545,7 @@
   "costa rica niega la entrada al país a la relatora de la onu francesca albanese por sus vínculos con actos terroristas",
   "courtois ya piensa en el retiro el mundial 2030 como despedida",
   "cruce de reproches por el mundial 2030 psoe y vox alertan de los costes para zaragoza y el pp asegura que tiene una solvencia incuestionable",
+  "cuándo empiezan las eliminatorias para el mundial 2030 y qué se sabe de la selección argentina",
   "cuándo juega españa contra francia en la liga de naciones 2027 fechas horarios y dónde se disputan los cu",
   "cuándo salen las entradas para el españa  francia de cuartos de final de la liga de las naciones",
   "cuándo salen las entradas para la semifinal de river contra independiente en el monumental",
@@ -594,6 +598,7 @@
   "el mundial 2030 abre la pugna en españa cada territorio reclama su protagonismo",
   "el mundial 2030 dejará 440 millones en zaragoza las cifras del estudio de los economistas aragoneses",
   "el mundial 2030 dejaría un impacto económico de 440 millones de euros y más de 3000 empleos en zaragoza",
+  "el mundial 2030 divide a líderes y claves la política como el fútbol es un juego de equipo",
   "el mundial 2030 en el horizonte españa coanfitriona del centenario",
   "el mundial 2030 tendrá un máximo de 16 sedes",
   "el mundial 2030 toma forma en cornellel prat cinco partidos 39800 espectadores y 300 plazas más de parking",
@@ -717,6 +722,7 @@
   "gran canaria empieza a trazar su camino al mundial 2030 con la creación del comité de sede",
   "gran canaria quema etapas en su camino al mundial 2030",
   "gran canaria recibe la tercera visita de la fifa a las puertas de arrancar la reforma del estadio en diciembre",
+  "ha reabierto la estación de san mamés así funciona el metro de bilbao tras el incendio",
   "habla una de las víctimas del estafador confeso de las entradas para el concierto de estopa en valncia  levanteemv",
   "hacienda confirma que verifactu se retrasa hasta octubre de 2028",
   "hijos de la ruina reúne a natos y waor y recycled j las entradas ya están a la venta",
@@ -1018,6 +1024,7 @@
   "sorteo selección gourmet diario información",
   "spotify camp nou o bernabéu guerra deportiva y política entre barcelona y madrid por la final del mundial 2030",
   "sudamérica apunta a un mundial 2030 histórico podría contar con hasta ocho selecciones",
+  "sudamérica podría tener hasta 8 selecciones en el mundial 2030 así se repartirán los cupos",
   "sudamérica podría tener hasta ocho selecciones en el mundial 2030",
   "sudamérica podría tener hasta ocho selecciones en el mundial 2030 tras una decisión de la fifa",
   "sudán pide una plaza directa en el mundial 2030",
@@ -1045,6 +1052,7 @@
   "un triunfo histórico para conmebol la fifa le aprobó hasta 8 plazas para el mundial 2030",
   "una nueva era anticipan cambio histórico para eliminatorias sudamericanas rumbo al mundial 2030",
   "universitario inició la venta de entradas para la noche crema 2027 estos son los precios",
+  "valncia avanza con optimismo para ser sede del mundial 2030 pero la alcaldesa avisa analizará con mucha cabeza las exigencias de la fifa",
   "vender 29 millones de entradas para asegurar us 600 millones de ganancias la estrategia de sudamérica para convencer a world rugby de organizar el mundial 2035",
   "verstappen revoluciona daytona",
   "visita de la fifa al nou mestalla mundial 2030",
@@ -1065,5 +1073,5 @@
   "zaragoza podría generar unos 440 millones de euros de actividad económica por ser sede del mundial 2030"
  ],
  "latido": "2027-01",
- "comprobaciones_mes": 5
+ "comprobaciones_mes": 6
 }
